@@ -48,72 +48,79 @@ html {
 
 body { min-height: 100vh; }
 
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  border-radius: 9999px;
-  background-color: #F4A259;
-  color: white;
-  font-weight: 600;
-  padding: 0.875rem 1.75rem;
-  font-size: 1rem;
-  box-shadow: 0 4px 14px rgba(244,162,89,0.35);
-  text-decoration: none;
-  transition: background-color 0.2s, box-shadow 0.2s, transform 0.15s;
-  border: none;
-  cursor: pointer;
-}
-.btn-primary:hover {
-  background-color: #e8883a;
-  box-shadow: 0 6px 20px rgba(232,136,58,0.4);
-  transform: translateY(-1px);
-}
-.btn-primary:focus-visible {
-  outline: 2px solid #F4A259;
-  outline-offset: 2px;
-}
+/* Tailwind v4 puts utilities in a layer, and UNLAYERED css beats layered css in
+   the cascade — so `.btn-primary { display:inline-flex }` was overriding the
+   `hidden` utility. The header CTA stayed visible on phones, adding 174px and
+   forcing the layout viewport to 432px at every width. Inside @layer components
+   the utilities win again, as intended. */
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    background-color: #F4A259;
+    color: white;
+    font-weight: 600;
+    padding: 0.875rem 1.75rem;
+    font-size: 1rem;
+    box-shadow: 0 4px 14px rgba(244,162,89,0.35);
+    text-decoration: none;
+    transition: background-color 0.2s, box-shadow 0.2s, transform 0.15s;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    background-color: #e8883a;
+    box-shadow: 0 6px 20px rgba(232,136,58,0.4);
+    transform: translateY(-1px);
+  }
+  .btn-primary:focus-visible {
+    outline: 2px solid #F4A259;
+    outline-offset: 2px;
+  }
 
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  border-radius: 9999px;
-  border: 2px solid #147078;
-  color: #147078;
-  font-weight: 600;
-  padding: 0.75rem 1.75rem;
-  font-size: 1rem;
-  text-decoration: none;
-  transition: background-color 0.2s, color 0.2s;
-  background: transparent;
-  cursor: pointer;
-}
-.btn-secondary:hover {
-  background-color: #147078;
-  color: white;
-}
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    border: 2px solid #147078;
+    color: #147078;
+    font-weight: 600;
+    padding: 0.75rem 1.75rem;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+    background: transparent;
+    cursor: pointer;
+  }
+  .btn-secondary:hover {
+    background-color: #147078;
+    color: white;
+  }
 
-.btn-white {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  border-radius: 9999px;
-  background-color: white;
-  color: #0E5C63;
-  font-weight: 600;
-  padding: 0.875rem 1.75rem;
-  font-size: 1rem;
-  box-shadow: 0 4px 14px rgba(0,0,0,.12);
-  text-decoration: none;
-  transition: background-color 0.2s;
-  border: none;
-  cursor: pointer;
+  .btn-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    background-color: white;
+    color: #0E5C63;
+    font-weight: 600;
+    padding: 0.875rem 1.75rem;
+    font-size: 1rem;
+    box-shadow: 0 4px 14px rgba(0,0,0,.12);
+    text-decoration: none;
+    transition: background-color 0.2s;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-white:hover { background-color: #f0fbfc; }
 }
-.btn-white:hover { background-color: #f0fbfc; }
 
 .section-heading {
   font-size: clamp(1.75rem, 4vw, 2.25rem);
@@ -166,6 +173,10 @@ body { min-height: 100vh; }
 .prose-medical strong { font-weight: 600; color: #1E2A2E; }
 
 @media (max-width: 767px) {
+  /* The bar is fixed with left:0/right:0, so its width always mirrors the layout
+     viewport — it was a symptom of the header overflow above, not the cause. The
+     tightening below is still worth keeping: it stops the two labels wrapping on
+     a 320px screen. */
   .mobile-sticky-cta {
     position: fixed;
     bottom: 0; left: 0; right: 0;
@@ -174,5 +185,12 @@ body { min-height: 100vh; }
     background: white;
     border-top: 1px solid #eceff1;
     box-shadow: 0 -4px 24px rgba(0,0,0,.08);
+  }
+  /* 1.75rem of side padding on each button is what pushed the pair over the
+     edge. Tightening it here keeps both labels on one line down to 320px. */
+  .mobile-sticky-cta .btn-primary,
+  .mobile-sticky-cta .btn-secondary {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
   }
 }
