@@ -25,7 +25,7 @@ export const treatments: Treatment[] = [
     metaDescription: 'Epidural steroid injections for back pain, sciatica & disc pain in Dallas. Board-certified pain physicians. Same-day appointments available.',
     heroHeading: 'Epidural Steroid Injections in Dallas, TX',
     heroSubheading: 'Fast, targeted relief for back pain, sciatica, and nerve root inflammation.',
-    intro: 'An epidural steroid injection delivers corticosteroid medication directly into the epidural space — the area surrounding the spinal nerve roots — to reduce inflammation and interrupt the pain cycle caused by [herniated discs](/conditions/herniated-disc/), [sciatica](/conditions/sciatica/), and spinal stenosis. Dallas patients choose this procedure because it provides targeted relief that oral medications cannot match, often within days, without surgery or significant downtime.',
+    intro: 'An epidural steroid injection delivers corticosteroid medication directly into the epidural space — the area surrounding the spinal nerve roots — to reduce inflammation and interrupt the pain cycle caused by [herniated and degenerative discs](/conditions/herniated-disc/), sciatica, and spinal stenosis. Dallas patients choose this procedure because it provides targeted relief that oral medications cannot match, often within days, without surgery or significant downtime.',
     body: `An epidural steroid injection (ESI) places a small volume of corticosteroid — combined with a local anesthetic — into the epidural space just outside the membrane surrounding the spinal cord and nerve roots. Spinal nerve pain is almost always driven by chemical inflammation, not just physical compression. A herniated disc, for example, releases inflammatory proteins that irritate nearby nerve roots even before the disc physically contacts them. The corticosteroid injected during an ESI suppresses this inflammatory cascade at the source, which is why the procedure works even when imaging doesn't show severe compression.
 
 The local anesthetic included in the injection provides immediate, temporary relief — often dramatic — that lasts several hours. This "flash" of relief also serves a diagnostic purpose: if it eliminates your pain, it confirms the epidural space and targeted nerve level are the right treatment zone.
@@ -35,7 +35,7 @@ The local anesthetic included in the injection provides immediate, temporary rel
 Our Dallas physicians use the approach best matched to your specific pain pattern:
 
 - **Interlaminar ESI** — delivers medication into the posterior epidural space and is efficient for bilateral or central pain affecting both sides
-- **Transforaminal ESI** — the most targeted option, directing medication through the nerve's own opening (foramen) to reach the front of the epidural space where disc-related inflammation concentrates. Preferred for one-sided [sciatica](/conditions/sciatica/) or arm pain from a [herniated disc](/conditions/herniated-disc/)
+- **Transforaminal ESI** — the most targeted option, directing medication through the nerve's own opening (foramen) to reach the front of the epidural space where disc-related inflammation concentrates. Preferred for one-sided sciatica or arm pain from a [herniated disc pain](/conditions/herniated-disc/)
 - **Caudal ESI** — accessed through the sacral hiatus at the base of the spine; well-suited for lower lumbar and post-surgical patients
 
 <table class="w-full text-sm border-collapse my-6">
@@ -57,8 +57,8 @@ Our Dallas physicians use the approach best matched to your specific pain patter
 ESIs work best when pain originates from nerve root irritation or compression — not from the joints or muscles alone. You are likely a good candidate if you have:
 
 - Radiating leg pain (sciatica) or arm pain with a corresponding finding on MRI or CT
-- [Back pain](/conditions/back-pain/) or [neck pain](/conditions/neck-pain/) worsened by sitting, bending, or coughing — signs of disc or nerve involvement
-- [Spinal stenosis](/conditions/spinal-stenosis/) causing leg heaviness or cramping with walking
+- [Chronic back pain](/conditions/back-pain/) or neck pain worsened by sitting, bending, or coughing — signs of disc or nerve involvement
+- Spinal stenosis causing leg heaviness or cramping with walking
 - Acute disc herniation limiting your ability to participate in physical therapy
 
 ESIs are generally not appropriate for mechanical back pain without nerve involvement, active infection, or uncontrolled bleeding disorders.
@@ -71,7 +71,7 @@ ESIs are generally not appropriate for mechanical back pain without nerve involv
 4. The corticosteroid and anesthetic solution is injected slowly. You may feel pressure or a mild spread of warmth in your back or legs — this is normal.
 5. The needle is removed. You rest briefly, then are discharged — most patients drive themselves home.
 6. For the first 48 hours, take it easy and avoid strenuous activity. The treated area may feel sore or your usual pain may temporarily intensify before the steroid takes effect.
-7. Relief builds gradually over the next 1–2 weeks. If significant improvement occurs, we use that window to begin [physical therapy](/treatments/physical-therapy/) to address the underlying biomechanical factors.`,
+7. Relief builds gradually over the next 1–2 weeks. If significant improvement occurs, we use that window to begin [guided physical therapy](/treatments/physical-therapy/) to address the underlying biomechanical factors.`,
     benefits: ['Rapid reduction of nerve inflammation', 'Significant decrease in radicular pain', 'Enables participation in physical therapy', 'Minimally invasive office procedure', 'Most insurance plans covered', 'Avoids or delays need for surgery'],
     conditions: ['back-pain', 'sciatica', 'herniated-disc', 'spinal-stenosis', 'neck-pain'],
     relatedTreatments: ['nerve-block', 'radiofrequency-ablation', 'physical-therapy'],
@@ -98,16 +98,16 @@ ESIs are generally not appropriate for mechanical back pain without nerve involv
     metaDescription: 'Diagnostic and therapeutic nerve blocks in Dallas, TX. Targeted pain relief for back, neck, headaches & more. Same-day appointments available.',
     heroHeading: 'Nerve Blocks in Dallas, TX',
     heroSubheading: 'Precisely targeted nerve blocks for fast, lasting pain relief.',
-    intro: 'A nerve block delivers anesthetic or anti-inflammatory medication alongside a specific nerve or nerve cluster — interrupting the pain signal at its source rather than masking it systemically. At our Dallas clinic, nerve blocks serve two purposes: they confirm which nerve is generating your pain, and they provide direct therapeutic relief for [back pain](/conditions/back-pain/), [neck pain](/conditions/neck-pain/), headaches, and nerve-related conditions that haven\'t responded to medications.',
+    intro: 'A nerve block delivers anesthetic or anti-inflammatory medication alongside a specific nerve or nerve cluster — interrupting the pain signal at its source rather than masking it systemically. At our Dallas clinic, nerve blocks serve two purposes: they confirm which nerve is generating your pain, and they provide direct therapeutic relief for back pain, neck pain, headaches, and nerve-related conditions that haven\'t responded to medications.',
     body: `When a nerve fires pain signals, the most direct way to interrupt that signal is at the nerve itself — not after it has traveled to your brain. A nerve block places a small volume of local anesthetic, corticosteroid, or both alongside a specific nerve or nerve plexus, temporarily or therapeutically quieting that nerve's activity. This approach is more targeted than an epidural injection (which covers a broader area) and far more specific than oral medications.
 
-Our Dallas physicians use nerve blocks in two ways. As a **diagnostic tool**, the immediate relief from a local anesthetic block tells us precisely which nerve is responsible for your pain — information that can guide more permanent treatment like [radiofrequency ablation](/treatments/radiofrequency-ablation/). As a **therapeutic treatment**, adding corticosteroid to the block can reduce nerve inflammation for weeks to months.
+Our Dallas physicians use nerve blocks in two ways. As a **diagnostic tool**, the immediate relief from a local anesthetic block tells us precisely which nerve is responsible for your pain — information that can guide more permanent treatment like [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/). As a **therapeutic treatment**, adding corticosteroid to the block can reduce nerve inflammation for weeks to months.
 
 **Types of Nerve Blocks Performed at Our Dallas Clinic**
 
-- **Medial branch nerve blocks** — injections to the small nerves supplying the facet joints of the spine. Positive results on two separate blocks are required before proceeding to radiofrequency ablation. Used to confirm and treat [back pain](/conditions/back-pain/) from facet arthritis
+- **Medial branch nerve blocks** — injections to the small nerves supplying the facet joints of the spine. Positive results on two separate blocks are required before proceeding to radiofrequency ablation. Used to confirm and treat [chronic back pain](/conditions/back-pain/) from facet arthritis
 - **Selective nerve root blocks** — a single nerve root is targeted when imaging shows multiple possible levels or when one-sided leg or arm pain needs precise diagnostic confirmation
-- **Occipital nerve blocks** — anesthetic delivered to the greater and lesser occipital nerves at the base of the skull for occipital neuralgia, cervicogenic headache, and chronic [migraines](/conditions/migraines-headaches/)
+- **Occipital nerve blocks** — anesthetic delivered to the greater and lesser occipital nerves at the base of the skull for occipital neuralgia, cervicogenic headache, and chronic migraines
 - **Stellate ganglion block** — targets the cervical sympathetic chain for complex regional pain syndrome and sympathetically maintained pain
 - **Sympathetic nerve blocks** — lumbar sympathetic blocks for lower extremity CRPS and vascular pain
 - **Celiac plexus block** — for cancer-related abdominal pain and chronic pancreatitis
@@ -130,8 +130,8 @@ Our Dallas physicians use nerve blocks in two ways. As a **diagnostic tool**, th
 
 Nerve blocks are appropriate for patients whose pain has a clear nerve or joint source that can be targeted anatomically. You may be a good candidate if:
 
-- You have [neck pain](/conditions/neck-pain/) or back pain suspected to originate from the facet joints
-- You have [sciatica](/conditions/sciatica/) or radiculopathy where a specific nerve root needs to be confirmed as the generator
+- You have [chronic neck pain](/conditions/neck-pain/) or back pain suspected to originate from the facet joints
+- You have sciatica or radiculopathy where a specific nerve root needs to be confirmed as the generator
 - You have chronic headaches driven by occipital nerve irritation
 - You want to confirm whether radiofrequency ablation would provide lasting benefit before committing to that procedure
 - Medications have provided incomplete or temporary relief
@@ -172,7 +172,7 @@ Nerve blocks are not appropriate for patients with active infection near the tar
     metaDescription: 'Spinal cord stimulation (SCS) for chronic back, leg, or nerve pain in Dallas. Transform your pain. Board-certified specialists. Call today.',
     heroHeading: 'Spinal Cord Stimulation in Dallas, TX',
     heroSubheading: 'Life-changing technology for chronic pain that has not responded to other treatments.',
-    intro: 'Spinal cord stimulation (SCS) is an FDA-approved implantable therapy that uses gentle electrical pulses to interrupt chronic pain signals before they reach the brain. For Dallas patients with [chronic back pain](/conditions/back-pain/), [neuropathy](/conditions/neuropathy/), or persistent pain after spine surgery, SCS can produce dramatic reductions in pain and opioid use — and you test it for a full week before any permanent commitment.',
+    intro: 'Spinal cord stimulation (SCS) is an FDA-approved implantable therapy that uses gentle electrical pulses to interrupt chronic pain signals before they reach the brain. For Dallas patients with [chronic back pain](/conditions/back-pain/), neuropathy, or persistent pain after spine surgery, SCS can produce dramatic reductions in pain and opioid use — and you test it for a full week before any permanent commitment.',
     body: `Spinal cord stimulation works by delivering mild electrical pulses through thin insulated wires (leads) positioned in the epidural space near the spinal cord. These pulses modulate the pain signals traveling from the body toward the brain — in effect, disrupting the transmission before the brain interprets it as pain. Depending on the technology used, you may feel a gentle tingling that replaces pain, or with newer high-frequency systems, you may feel nothing at all while still receiving the benefit.
 
 The underlying mechanism draws on the gate control theory of pain: electrical stimulation of large sensory nerve fibers effectively closes the "gate" to smaller pain fibers carrying chronic pain signals. Modern SCS systems refine this further by using burst patterns or kilohertz-frequency stimulation that produces pain relief through pathways that don't require you to perceive any sensation.
@@ -183,9 +183,9 @@ SCS is appropriate for patients who have exhausted conservative treatments and a
 
 - [Chronic back pain](/conditions/back-pain/) with or without leg pain that has persisted despite 6 or more months of physical therapy, medications, and injections
 - Failed back surgery syndrome — persistent leg or back pain after one or more spinal surgeries
-- [Neuropathy](/conditions/neuropathy/) — including diabetic peripheral neuropathy and chemotherapy-related nerve pain
+- Neuropathy — including diabetic peripheral neuropathy and chemotherapy-related nerve pain
 - Complex regional pain syndrome (CRPS) type I or II
-- [Sciatica](/conditions/sciatica/) that has not resolved with epidural steroid injections
+- Sciatica that has not resolved with epidural steroid injections
 
 A psychological evaluation and medical screening are part of every candidacy assessment — SCS requires the patient to be an active partner in managing the device, and outcomes are best when mental health conditions are appropriately addressed.
 
@@ -237,7 +237,7 @@ A psychological evaluation and medical screening are part of every candidacy ass
     metaDescription: 'Radiofrequency ablation for lasting back, neck, and joint pain relief in Dallas. Up to 18 months of relief. Same-day appointments available.',
     heroHeading: 'Radiofrequency Ablation in Dallas, TX',
     heroSubheading: 'Up to 18 months of lasting pain relief — the most durable injection-based treatment.',
-    intro: 'Radiofrequency ablation (RFA) uses controlled heat to disrupt the small nerves that carry pain signals from arthritic spinal facets and joints to the brain. For Dallas patients with [chronic back pain](/conditions/back-pain/), [neck pain](/conditions/neck-pain/), or [knee arthritis](/conditions/knee-pain/) confirmed by diagnostic nerve blocks, RFA provides 12–18 months of significant relief — far longer than any corticosteroid injection — without surgery.',
+    intro: 'Radiofrequency ablation (RFA) uses controlled heat to disrupt the small nerves that carry pain signals from arthritic spinal facets and joints to the brain. For Dallas patients with [chronic back pain](/conditions/back-pain/), neck pain, or knee arthritis confirmed by diagnostic nerve blocks, RFA provides 12–18 months of significant relief — far longer than any corticosteroid injection — without surgery.',
     body: `Radiofrequency ablation works by applying focused heat to a specific nerve — typically a small sensory nerve branch supplying an arthritic joint. The heat creates a controlled lesion in the nerve tissue, disrupting its ability to transmit pain signals. Because the nerve has not been cut, it will eventually regenerate; most patients see pain gradually return after 12–18 months, at which point RFA can be repeated with a similar result.
 
 This is different from injecting medication. RFA does not reduce inflammation the way corticosteroids do — it changes the nerve itself. For patients with confirmed facet-joint arthritis, sacroiliac joint pain, or knee osteoarthritis, RFA offers relief that no medication or injection can sustain as long. It is also opioid-sparing: many Dallas patients use RFA to reduce or eliminate their reliance on daily pain medications.
@@ -246,11 +246,11 @@ One critical step comes before RFA: **two separate positive diagnostic nerve blo
 
 **Conditions Treated with RFA at Our Dallas Clinic**
 
-- **Lumbar facet RFA** — the most common indication. Axial [back pain](/conditions/back-pain/) from facet arthritis, worsened by extension and rotation, confirmed by medial branch blocks
-- **Cervical facet RFA** — for [neck pain](/conditions/neck-pain/) from facet arthritis or whiplash injury, including pain that refers into the shoulders and head
-- **Genicular nerve RFA for knee osteoarthritis** — ablates the sensory nerves supplying the knee joint. An option for patients with significant [knee pain](/conditions/knee-pain/) from arthritis who want to delay or avoid replacement surgery
+- **Lumbar facet RFA** — the most common indication. Axial [chronic back pain](/conditions/back-pain/) from facet arthritis, worsened by extension and rotation, confirmed by medial branch blocks
+- **Cervical facet RFA** — for neck pain from facet arthritis or whiplash injury, including pain that refers into the shoulders and head
+- **Genicular nerve RFA for knee osteoarthritis** — ablates the sensory nerves supplying the knee joint. An option for patients with significant knee pain from arthritis who want to delay or avoid replacement surgery
 - **Sacroiliac joint RFA** — for SI joint pain confirmed by diagnostic SI joint injections; cooled RFA improves accuracy for this variable anatomy
-- **Hip joint RFA** — emerging application for [hip pain](/conditions/hip-pain/) from osteoarthritis in patients seeking a non-surgical option
+- **Hip joint RFA** — emerging application for hip pain from osteoarthritis in patients seeking a non-surgical option
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Procedure at a Glance</caption>
@@ -270,10 +270,10 @@ One critical step comes before RFA: **two separate positive diagnostic nerve blo
 
 You are likely a good candidate for RFA if:
 
-- You have [back pain](/conditions/back-pain/) or [neck pain](/conditions/neck-pain/) that is axial (centered in the spine) and worsened by extension movements — patterns consistent with facet joint involvement
+- You have [chronic back pain](/conditions/back-pain/) or neck pain that is axial (centered in the spine) and worsened by extension movements — patterns consistent with facet joint involvement
 - You have had two separate diagnostic nerve block procedures, each providing at least 50–80% temporary pain relief
 - You want longer-lasting relief than injections can provide without surgery
-- You have [knee pain](/conditions/knee-pain/) or [hip pain](/conditions/hip-pain/) from osteoarthritis and want a non-surgical pain management option
+- You have knee pain or hip pain from osteoarthritis and want a non-surgical pain management option
 
 RFA is not appropriate for patients without prior diagnostic confirmation, those with active infection, severe coagulopathy, or those whose pain pattern suggests a different source (nerve root compression, for example, is better treated with [epidural steroid injections](/treatments/epidural-steroid-injection/)).
 
@@ -312,7 +312,7 @@ RFA is not appropriate for patients without prior diagnostic confirmation, those
     metaDescription: 'Trigger point injections for muscle knots, myofascial pain, and headaches in Dallas. Fast relief in-office. Same-day appointments available.',
     heroHeading: 'Trigger Point Injections in Dallas, TX',
     heroSubheading: 'Instant relief from stubborn muscle knots and myofascial pain.',
-    intro: 'Trigger point injections target the tight, hypersensitive muscle nodules that cause both local pain and referred pain in predictable patterns throughout the body. At our Dallas clinic, this quick in-office procedure provides immediate relief from [myofascial pain](/conditions/fibromyalgia/), tension headaches, and regional muscle pain — including the neck and shoulder tightness that office workers and DFW commuters develop over months of poor ergonomics.',
+    intro: 'Trigger point injections target the tight, hypersensitive muscle nodules that cause both local pain and referred pain in predictable patterns throughout the body. At our Dallas clinic, this quick in-office procedure provides immediate relief from [myofascial pain syndrome](/conditions/fibromyalgia/), tension headaches, and regional muscle pain — including the neck and shoulder tightness that office workers and DFW commuters develop over months of poor ergonomics.',
     body: `A trigger point is a discrete, tender nodule within a taut band of muscle fiber. When you press on it, it hurts locally — and often refers pain to a distant, predictable location. The classic example: a trigger point in the upper trapezius muscle (the top of your shoulder) refers pain up the side of the neck and behind the ear, closely mimicking a tension headache. This referred pain pattern is why trigger points are frequently overlooked — the source of pain is not where the pain is felt.
 
 Trigger points form when a muscle fiber gets stuck in a contracted state, depriving itself of normal circulation and accumulating metabolic waste. This creates a self-perpetuating pain cycle: the contracted fiber is painful, and the pain causes neighboring fibers to tighten further. Injection directly into the trigger point breaks this cycle mechanically and chemically.
@@ -323,12 +323,12 @@ A thin needle is inserted into the trigger point. The mechanical disruption of t
 
 **Conditions Treated at Our Dallas Clinic**
 
-- [Fibromyalgia](/conditions/fibromyalgia/) — trigger point injections as part of a broader multimodal management plan
+- Fibromyalgia — trigger point injections as part of a broader multimodal management plan
 - Myofascial pain syndrome affecting the neck, shoulders, upper and lower back
 - [Migraines and tension headaches](/conditions/migraines-headaches/) driven by trigger points in the trapezius, sternocleidomastoid, and suboccipital muscles
-- Piriformis syndrome — a common source of [back pain](/conditions/back-pain/) that mimics sciatica
+- Piriformis syndrome — a common source of back pain that mimics sciatica
 - Whiplash-related muscle pain and post-accident cervical muscle tightness
-- [Shoulder pain](/conditions/shoulder-pain/) from rotator cuff muscle trigger points
+- Shoulder pain from rotator cuff muscle trigger points
 - Work-related upper extremity myofascial pain common in DFW technology and office workers
 
 <table class="w-full text-sm border-collapse my-6">
@@ -349,7 +349,7 @@ A thin needle is inserted into the trigger point. The mechanical disruption of t
 Trigger point injections are appropriate for patients whose pain has a clear myofascial component — meaning the pain can be reproduced by pressing on a specific muscle location. You are likely a good candidate if:
 
 - You have identifiable, tender muscle knots that reproduce your pain when pressed
-- Your [neck pain](/conditions/neck-pain/) or [shoulder pain](/conditions/shoulder-pain/) is accompanied by muscle tightness and headaches
+- Your [chronic neck pain](/conditions/neck-pain/) or shoulder pain is accompanied by muscle tightness and headaches
 - Your headaches are associated with tight muscles at the base of the skull or the top of the shoulders
 - You have tried massage, stretching, and anti-inflammatory medications with incomplete relief
 
@@ -361,7 +361,7 @@ Trigger point injections are appropriate for patients whose pain has a clear myo
 4. Local anesthetic is injected. Most patients feel immediate softening of the muscle tightness.
 5. The process is repeated at each identified trigger point. A typical session involves 3–6 sites.
 6. After the procedure, the treated muscles feel sore for 24–48 hours — similar to the soreness after a deep tissue massage.
-7. Apply heat (not ice) to the treated areas and perform gentle stretching in the days following injection to prevent the trigger point from reforming. We often coordinate [physical therapy](/treatments/physical-therapy/) referrals to address the postural and movement factors that allowed trigger points to develop.`,
+7. Apply heat (not ice) to the treated areas and perform gentle stretching in the days following injection to prevent the trigger point from reforming. We often coordinate [guided physical therapy](/treatments/physical-therapy/) referrals to address the postural and movement factors that allowed trigger points to develop.`,
     benefits: ['Fast in-office procedure', 'Immediate pain relief', 'No imaging required', 'Same-day return to activity', 'Effective for headaches and regional pain', 'Combinable with physical therapy'],
     conditions: ['fibromyalgia', 'migraines-headaches', 'back-pain', 'neck-pain', 'shoulder-pain'],
     relatedTreatments: ['nerve-block', 'physical-therapy', 'epidural-steroid-injection'],
@@ -388,7 +388,7 @@ Trigger point injections are appropriate for patients whose pain has a clear myo
     metaDescription: 'Precise joint injections for knee, hip, shoulder, and spine in Dallas. Corticosteroid & PRP available. Same-day appointments. Call today.',
     heroHeading: 'Joint Injections in Dallas, TX',
     heroSubheading: 'Targeted joint injections for rapid, lasting arthritis and joint pain relief.',
-    intro: 'Joint injections deliver anti-inflammatory or lubricating medication directly into a painful joint, reaching concentrations no oral medication can achieve. Our Dallas pain physicians use image guidance — fluoroscopy or ultrasound — for precise placement when treating [knee pain](/conditions/knee-pain/), [hip pain](/conditions/hip-pain/), [shoulder pain](/conditions/shoulder-pain/), and spinal facet joints, giving Dallas patients faster, more reliable relief from [arthritis](/conditions/arthritis/) and joint degeneration.',
+    intro: 'Joint injections deliver anti-inflammatory or lubricating medication directly into a painful joint, reaching concentrations no oral medication can achieve. Our Dallas pain physicians use image guidance — fluoroscopy or ultrasound — for precise placement when treating knee pain, hip pain, shoulder pain, and spinal facet joints, giving Dallas patients faster, more reliable relief from arthritis and joint degeneration.',
     body: `When a joint is inflamed or arthritic, the synovial membrane lining the joint becomes swollen and overproduces fluid. This drives pain, stiffness, and reduced range of motion. Oral anti-inflammatory medications reach the joint only indirectly — passing through the digestive system, bloodstream, and every tissue in the body before a fraction arrives at the target. A joint injection bypasses all of that, placing a therapeutic agent directly inside the joint where concentrations can be ten to one hundred times higher than any oral dose could safely achieve.
 
 The choice of what to inject depends on your joint, your age, the severity of arthritis, and your goals. Our Dallas physicians offer three main injection types and individualize the approach for each patient.
@@ -397,7 +397,7 @@ The choice of what to inject depends on your joint, your age, the severity of ar
 
 **Corticosteroid injections** are the fastest-acting option. Corticosteroid powerfully suppresses joint inflammation — reducing swelling, pain, and warmth within 3–5 days. Effects typically last 4–12 weeks. These are the first-line injection choice for acute arthritis flares, inflammatory arthritis (rheumatoid, psoriatic), and patients who need rapid relief before a major event or travel.
 
-**Hyaluronic acid (viscosupplementation)** replenishes the joint fluid that has thinned with osteoarthritis. Healthy joint fluid is thick and lubricating; arthritic joint fluid becomes watery and loses its cushioning properties. Injecting pharmaceutical hyaluronic acid restores lubrication and can provide 4–6 months of relief. Best evidence is for [knee pain](/conditions/knee-pain/) from osteoarthritis, and it is a useful option for patients who cannot tolerate repeated steroids.
+**Hyaluronic acid (viscosupplementation)** replenishes the joint fluid that has thinned with osteoarthritis. Healthy joint fluid is thick and lubricating; arthritic joint fluid becomes watery and loses its cushioning properties. Injecting pharmaceutical hyaluronic acid restores lubrication and can provide 4–6 months of relief. Best evidence is for [chronic knee pain](/conditions/knee-pain/) from osteoarthritis, and it is a useful option for patients who cannot tolerate repeated steroids.
 
 **Platelet-rich plasma (PRP)** uses concentrated growth factors from your own blood to stimulate repair within the joint. It works more slowly than corticosteroid but tends to last 12–18 months and may slow disease progression. We also offer [dedicated PRP therapy sessions](/treatments/regenerative-prp-therapy/) for patients who want a full regenerative evaluation.
 
@@ -405,10 +405,10 @@ The choice of what to inject depends on your joint, your age, the severity of ar
 
 - Knees — the most common injection site in our Dallas practice
 - Hips — always performed under fluoroscopic or ultrasound guidance given the depth of the hip joint
-- Shoulders — glenohumeral joint and acromioclavicular (AC) joint for [shoulder pain](/conditions/shoulder-pain/) from rotator cuff arthritis or AC separation
-- Lumbar, thoracic, and cervical facet joints for [back pain](/conditions/back-pain/) and [neck pain](/conditions/neck-pain/) from spinal arthritis
+- Shoulders — glenohumeral joint and acromioclavicular (AC) joint for [chronic shoulder pain](/conditions/shoulder-pain/) from rotator cuff arthritis or AC separation
+- Lumbar, thoracic, and cervical facet joints for back pain and neck pain from spinal arthritis
 - Sacroiliac joints
-- Ankles, wrists, and hand joints for [joint pain](/conditions/joint-pain/) from inflammatory or degenerative arthritis
+- Ankles, wrists, and hand joints for joint pain from inflammatory or degenerative arthritis
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Procedure at a Glance</caption>
@@ -428,7 +428,7 @@ The choice of what to inject depends on your joint, your age, the severity of ar
 
 Joint injections are appropriate for patients with documented joint pain from arthritis, inflammatory disease, or joint degeneration who want targeted relief beyond what oral medications provide. You are likely a good candidate if:
 
-- You have [arthritis](/conditions/arthritis/) in the knee, hip, shoulder, or spinal joints with pain limiting daily activities
+- You have [arthritis joint pain](/conditions/arthritis/) in the knee, hip, shoulder, or spinal joints with pain limiting daily activities
 - Oral anti-inflammatories provide incomplete relief or cause gastrointestinal side effects
 - You want to delay joint replacement surgery or reduce its urgency
 - You need rapid pain control before physical therapy, travel, or a major life event
@@ -441,7 +441,7 @@ Joint injections are appropriate for patients with documented joint pain from ar
 4. The selected agent — corticosteroid, hyaluronic acid, or PRP — is slowly injected. You may feel a sense of fullness or mild pressure inside the joint.
 5. The needle is removed. You rest briefly and are discharged. Most patients drive themselves home.
 6. Rest the injected joint and avoid strenuous activity for 24–48 hours. You may ice the joint for 15 minutes at a time to reduce post-injection soreness.
-7. As relief develops over the following days and weeks, this is an ideal time to begin or resume [physical therapy](/treatments/physical-therapy/) to strengthen the muscles around the joint and reduce long-term loading.`,
+7. As relief develops over the following days and weeks, this is an ideal time to begin or resume [guided physical therapy](/treatments/physical-therapy/) to strengthen the muscles around the joint and reduce long-term loading.`,
     benefits: ['Targeted delivery far superior to oral medications', 'Rapid onset of action', 'Multiple injection types for different needs', 'Image-guided precision for accuracy', 'Same-day outpatient procedure', 'Available for virtually every joint'],
     conditions: ['arthritis', 'knee-pain', 'hip-pain', 'shoulder-pain', 'joint-pain', 'back-pain'],
     relatedTreatments: ['radiofrequency-ablation', 'regenerative-prp-therapy', 'physical-therapy'],
@@ -468,7 +468,7 @@ Joint injections are appropriate for patients with documented joint pain from ar
     metaDescription: 'Physical therapy integrated with expert pain management in Dallas, TX. We coordinate your PT care for the best outcomes. Call today.',
     heroHeading: 'Physical Therapy for Pain Management in Dallas, TX',
     heroSubheading: 'Strengthen. Stabilize. Recover. The essential partner to every pain treatment.',
-    intro: 'Physical therapy addresses the biomechanical causes of pain — not just the pain itself — making it the most important long-term tool in any pain management plan. At our Dallas clinic, we coordinate PT referrals for [back pain](/conditions/back-pain/), [sciatica](/conditions/sciatica/), [neck pain](/conditions/neck-pain/), and joint conditions, timing them alongside injections and procedures to maximize what each treatment can achieve.',
+    intro: 'Physical therapy addresses the biomechanical causes of pain — not just the pain itself — making it the most important long-term tool in any pain management plan. At our Dallas clinic, we coordinate PT referrals for back pain, sciatica, neck pain, and joint conditions, timing them alongside injections and procedures to maximize what each treatment can achieve.',
     body: `Pain procedures reduce pain; physical therapy rebuilds the capacity to move without pain. These two goals are inseparable in lasting pain management. An injection that quiets an inflamed nerve creates a window — a period of reduced pain during which the muscles, joints, and movement patterns that drove the problem in the first place can actually be retrained. Without physical therapy, that window closes and the pain cycle resumes. With it, patients build a foundation that keeps pain from returning.
 
 At our Dallas clinic, we do not treat PT as a checkbox. We coordinate directly with physical therapy partners across the DFW area, communicate your specific deficits and treatment goals, and follow up at your next visit to ensure PT is providing the progress you need. The sequencing matters: for severe pain, a procedure first can make PT tolerable. For milder pain, PT alone may be sufficient.
@@ -477,11 +477,11 @@ At our Dallas clinic, we do not treat PT as a checkbox. We coordinate directly w
 
 **Manual therapy** involves hands-on joint mobilization, soft tissue manipulation, and myofascial release that complement our injection treatments. A skilled manual therapist can restore joint mobility that has been lost to guarding and disuse.
 
-**Therapeutic exercise** includes core stabilization, lumbar stabilization, hip strengthening, and progressive loading programs. The specific exercises are tailored to your diagnosis — [herniated disc](/conditions/herniated-disc/) rehab looks very different from [spinal stenosis](/conditions/spinal-stenosis/) rehab.
+**Therapeutic exercise** includes core stabilization, lumbar stabilization, hip strengthening, and progressive loading programs. The specific exercises are tailored to your diagnosis — [herniated disc pain](/conditions/herniated-disc/) rehab looks very different from spinal stenosis rehab.
 
-**McKenzie Method (MDT)** is a directional preference approach particularly effective for [sciatica](/conditions/sciatica/) and disc-related pain. A McKenzie-trained therapist identifies whether extension or flexion exercises centralize your radiating pain, then builds a home program around those movements.
+**McKenzie Method (MDT)** is a directional preference approach particularly effective for [sciatica nerve pain](/conditions/sciatica/) and disc-related pain. A McKenzie-trained therapist identifies whether extension or flexion exercises centralize your radiating pain, then builds a home program around those movements.
 
-**Aquatic therapy** uses water buoyancy to allow exercise at significantly reduced joint load — ideal for patients with severe [back pain](/conditions/back-pain/), advanced arthritis, fibromyalgia, or body weight that makes land-based exercise painful. Multiple Dallas-area facilities offer aquatic PT and we coordinate referrals to the one nearest you.
+**Aquatic therapy** uses water buoyancy to allow exercise at significantly reduced joint load — ideal for patients with [severe back pain](/conditions/back-pain/), advanced arthritis, fibromyalgia, or body weight that makes land-based exercise painful. Multiple Dallas-area facilities offer aquatic PT and we coordinate referrals to the one nearest you.
 
 **Instrument-assisted soft tissue mobilization (IASTM)** uses specialized tools to break down scar tissue and myofascial restrictions — particularly useful after surgery or injury.
 
@@ -503,7 +503,7 @@ At our Dallas clinic, we do not treat PT as a checkbox. We coordinate directly w
 
 Physical therapy is appropriate for virtually every patient with musculoskeletal or spinal pain — it is not a last resort. You will benefit most from PT if:
 
-- You have [back pain](/conditions/back-pain/), [neck pain](/conditions/neck-pain/), [sciatica](/conditions/sciatica/), or joint pain with identifiable movement limitations or muscle weakness
+- You have [chronic back pain](/conditions/back-pain/), neck pain, sciatica, or joint pain with identifiable movement limitations or muscle weakness
 - You have recently had a pain procedure and want to make the most of the relief window it creates
 - Your pain tends to recur — PT addresses why it keeps coming back
 - You want to reduce your reliance on medications or slow the progression of arthritis
@@ -542,7 +542,7 @@ Physical therapy is appropriate for virtually every patient with musculoskeletal
     metaDescription: 'Platelet-rich plasma (PRP) and regenerative therapy in Dallas. Natural healing for joints, tendons, and discs. Call for a consultation.',
     heroHeading: 'PRP & Regenerative Therapy in Dallas, TX',
     heroSubheading: 'Regenerative medicine using your body\'s own growth factors for lasting joint and tendon relief.',
-    intro: 'Platelet-rich plasma (PRP) therapy uses a concentrated preparation of your own blood\'s growth factors to stimulate healing in damaged joints, tendons, and soft tissue. For Dallas patients with [knee arthritis](/conditions/knee-pain/), [hip pain](/conditions/hip-pain/), rotator cuff tendinopathy, or [shoulder pain](/conditions/shoulder-pain/) who want a drug-free alternative to repeated corticosteroid injections, PRP offers lasting relief — typically 12–18 months — by working with your body\'s natural repair processes rather than simply suppressing inflammation.',
+    intro: 'Platelet-rich plasma (PRP) therapy uses a concentrated preparation of your own blood\'s growth factors to stimulate healing in damaged joints, tendons, and soft tissue. For Dallas patients with [knee arthritis pain](/conditions/knee-pain/), hip pain, rotator cuff tendinopathy, or shoulder pain who want a drug-free alternative to repeated corticosteroid injections, PRP offers lasting relief — typically 12–18 months — by working with your body\'s natural repair processes rather than simply suppressing inflammation.',
     body: `Corticosteroid injections reduce inflammation quickly and effectively, but they do not repair damaged tissue — and repeated steroid exposure carries risks over time. Platelet-rich plasma therapy takes a different approach: rather than suppressing the body's response, PRP amplifies its healing capacity. The result is slower to develop but tends to last significantly longer, and it works on the underlying tissue rather than masking the problem.
 
 **How PRP Is Prepared and Why It Works**
@@ -553,13 +553,13 @@ PRP is created by drawing 30–60 mL of your blood, then spinning it in a centri
 
 **Conditions Treated with PRP at Our Dallas Clinic**
 
-**Knee osteoarthritis** has the strongest published evidence base for PRP. Multiple randomized trials comparing PRP to hyaluronic acid show superior pain reduction and functional improvement from PRP, with effects lasting 12–18 months. Best results occur in patients with mild-to-moderate cartilage loss. For significant [knee pain](/conditions/knee-pain/) from arthritis, PRP is now our preferred non-steroid joint injection.
+**Knee osteoarthritis** has the strongest published evidence base for PRP. Multiple randomized trials comparing PRP to hyaluronic acid show superior pain reduction and functional improvement from PRP, with effects lasting 12–18 months. Best results occur in patients with mild-to-moderate cartilage loss. For significant [chronic knee pain](/conditions/knee-pain/) from arthritis, PRP is now our preferred non-steroid joint injection.
 
-**Rotator cuff tendinopathy and partial tears** respond well to PRP's collagen-stimulating properties. Studies show meaningful improvement in pain and shoulder function at one year compared to corticosteroid, which often provides faster but shorter-lasting relief for [shoulder pain](/conditions/shoulder-pain/).
+**Rotator cuff tendinopathy and partial tears** respond well to PRP's collagen-stimulating properties. Studies show meaningful improvement in pain and shoulder function at one year compared to corticosteroid, which often provides faster but shorter-lasting relief for [chronic shoulder pain](/conditions/shoulder-pain/).
 
 **Lateral epicondylitis (tennis elbow)** — clinical trials show a single PRP injection outperforms corticosteroid at one-year follow-up. For recurrent or refractory tennis elbow, PRP is the preferred approach.
 
-**Hip osteoarthritis** — emerging evidence supports PRP for [hip pain](/conditions/hip-pain/) from moderate arthritis, particularly in patients under 65 or those seeking to delay hip replacement.
+**Hip osteoarthritis** — emerging evidence supports PRP for [chronic hip pain](/conditions/hip-pain/) from moderate arthritis, particularly in patients under 65 or those seeking to delay hip replacement.
 
 **Plantar fasciitis** — for chronic plantar heel pain that has failed physical therapy and corticosteroid, PRP stimulates fascial repair and is associated with durable improvement.
 
@@ -581,7 +581,7 @@ PRP is created by drawing 30–60 mL of your blood, then spinning it in a centri
 
 PRP is well-suited for Dallas patients who:
 
-- Have mild-to-moderate [arthritis](/conditions/arthritis/) in the knee, hip, or shoulder and want a longer-lasting alternative to repeated corticosteroid injections
+- Have mild-to-moderate [arthritis joint pain](/conditions/arthritis/) in the knee, hip, or shoulder and want a longer-lasting alternative to repeated corticosteroid injections
 - Have tendinopathy — rotator cuff, patellar tendon, Achilles, or lateral elbow — that has not fully responded to physical therapy and one round of corticosteroid
 - Prefer a drug-free, biologic approach without systemic medications
 - Want to delay or avoid joint replacement surgery without high surgical risk

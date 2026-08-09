@@ -68,7 +68,7 @@ By the end of the visit, most patients have a clear diagnosis and a written trea
 
 ## Choosing a Clinic Close to Home
 
-Convenience matters when you are managing ongoing care that may involve several visits. A clinic near your home or workplace makes it far easier to keep appointments, attend follow-ups, and stay consistent with therapy. We serve patients across the Dallas–Fort Worth metroplex, with dedicated resources for [pain management in Plano, Frisco, Irving, and nearby suburbs](/locations/).
+Convenience matters when you are managing ongoing care that may involve several visits. A clinic near your home or workplace makes it far easier to keep appointments, attend follow-ups, and stay consistent with therapy. We serve patients across the Dallas–Fort Worth metroplex, with dedicated resources for [pain management across our metroplex locations](/locations/).
 
 ## The Real Cost of Waiting
 
@@ -246,7 +246,7 @@ These injections shine when inflammation is the driver of pain, such as in sciat
 
 Radiofrequency ablation takes a different approach. Instead of reducing inflammation, it uses precisely controlled heat to disable the tiny nerves that carry pain signals from a specific joint — most commonly the arthritic facet joints of the spine.
 
-Because it interrupts the pain pathway itself, [radiofrequency ablation](/treatments/radiofrequency-ablation/) provides much longer-lasting relief than an injection — typically twelve to eighteen months — making it ideal for chronic, arthritis-driven pain that keeps returning.
+Because it interrupts the pain pathway itself, [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) provides much longer-lasting relief than an injection — typically twelve to eighteen months — making it ideal for chronic, arthritis-driven pain that keeps returning.
 
 ## Which One Is Right for You?
 
@@ -315,7 +315,7 @@ These measures form the foundation of arthritis care, and for many patients with
 
 When conservative care is not enough, injections delivered directly into the affected joint can provide powerful, focused relief. Corticosteroid injections reduce inflammation within the joint, while other formulations help lubricate and cushion the surfaces.
 
-A well-placed [joint injection](/treatments/joint-injection/) can quiet a painful, inflamed knee, hip, or shoulder for weeks to months — often restoring enough comfort and mobility for patients to stay active and engaged in the strengthening exercises that protect the joint long term.
+A well-placed [joint injection treatment](/treatments/joint-injection/) can quiet a painful, inflamed knee, hip, or shoulder for weeks to months — often restoring enough comfort and mobility for patients to stay active and engaged in the strengthening exercises that protect the joint long term.
 
 ## Regenerative Options
 

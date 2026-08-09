@@ -33,7 +33,7 @@ Dallas's freeway grid — the convergence of I-75, I-35E, I-30, and LBJ — subj
 
 **Most Common Pain Conditions in Dallas**
 
-Dallas's broad demographics produce a correspondingly wide mix of pain conditions. Knowledge-economy workers in the Uptown and CBD high-rises present with [neck pain](/conditions/neck-pain/) and cervical disc disease from screen posture. Residents in South Dallas and West Dallas — communities with elevated diabetes rates — frequently need care for [diabetic neuropathy](/conditions/neuropathy/). Active baby boomers running the Katy Trail develop knee osteoarthritis and hip pain. The Medical District's own healthcare workers arrive with occupational back and shoulder injuries from patient handling.
+Dallas's broad demographics produce a correspondingly wide mix of pain conditions. Knowledge-economy workers in the Uptown and CBD high-rises present with [chronic neck pain](/conditions/neck-pain/) and cervical disc disease from screen posture. Residents in South Dallas and West Dallas — communities with elevated diabetes rates — frequently need care for diabetic neuropathy. Active baby boomers running the Katy Trail develop knee osteoarthritis and hip pain. The Medical District's own healthcare workers arrive with occupational back and shoulder injuries from patient handling.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Dallas and Surrounding Communities</caption>
@@ -48,7 +48,7 @@ Dallas's broad demographics produce a correspondingly wide mix of pain condition
 </tbody>
 </table>
 
-For lumbar disc herniations — the single most common condition we treat across Dallas — our first line of intervention is often an [epidural steroid injection](/treatments/epidural-steroid-injection/) combined with structured physical therapy. When disc or facet pain becomes chronic, [radiofrequency ablation](/treatments/radiofrequency-ablation/) can provide durable relief lasting twelve to eighteen months. We accept most major insurance plans including Blue Cross Blue Shield of Texas, Aetna, UnitedHealthcare, Cigna, Medicare, and Medicaid.
+For lumbar disc herniations — the single most common condition we treat across Dallas — our first line of intervention is often an [epidural steroid injection](/treatments/epidural-steroid-injection/) combined with structured physical therapy. When disc or facet pain becomes chronic, radiofrequency ablation can provide durable relief lasting twelve to eighteen months. We accept most major insurance plans including Blue Cross Blue Shield of Texas, Aetna, UnitedHealthcare, Cigna, Medicare, and Medicaid.
 
 If you are ready to stop managing pain alone, [request an appointment](/request-appointment/) and our team will build a plan around your Dallas life and schedule.`,
     localFacts: 'Dallas is the largest city in Dallas County and the ninth-largest city in the United States, with a population of approximately 1.3 million.',
@@ -84,7 +84,7 @@ On weekends, these same professionals lace up running shoes at Arbor Hills Natur
 
 **Most Common Pain Conditions in Plano**
 
-Tech neck (cervical spondylosis and disc disease from sustained screen posture) is the defining occupational pain condition of Plano's corporate corridor. We also see high volumes of [sciatica](/conditions/sciatica/) from lumbar disc herniations in desk workers, rotator cuff injuries in golfers and tennis players at Plano's many clubs, and [knee pain](/conditions/knee-pain/) in the city's large population of recreational runners. Plano's significant 65-plus retirement community presents with spinal stenosis, hip osteoarthritis, and peripheral neuropathy.
+Tech neck (cervical spondylosis and disc disease from sustained screen posture) is the defining occupational pain condition of Plano's corporate corridor. We also see high volumes of sciatica from lumbar disc herniations in desk workers, rotator cuff injuries in golfers and tennis players at Plano's many clubs, and [chronic knee pain](/conditions/knee-pain/) in the city's large population of recreational runners. Plano's significant 65-plus retirement community presents with spinal stenosis, hip osteoarthritis, and peripheral neuropathy.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Plano and Surrounding Communities</caption>
@@ -97,9 +97,9 @@ Tech neck (cervical spondylosis and disc disease from sustained screen posture) 
 </tbody>
 </table>
 
-For Plano's corporate workers with cervical disc pain, we typically begin with targeted [nerve block](/treatments/nerve-block/) procedures to calm acute inflammation before transitioning to [physical therapy](/treatments/physical-therapy/) focused on posture correction and deep cervical stabilization. For the older population dealing with facet joint arthritis or spinal stenosis, [radiofrequency ablation](/treatments/radiofrequency-ablation/) is often the most durable long-term solution.
+For Plano's corporate workers with cervical disc pain, we typically begin with targeted [nerve block procedures](/treatments/nerve-block/) to calm acute inflammation before transitioning to physical therapy focused on posture correction and deep cervical stabilization. For the older population dealing with facet joint arthritis or spinal stenosis, radiofrequency ablation is often the most durable long-term solution.
 
-Our neighbors in [Richardson](/locations/richardson/) along the Telecom Corridor face similar desk-work pain profiles — if you are closer to the US-75 and Campbell Road area, that page may also be useful. To schedule care tailored to Plano's pace, [contact our office](/contact/) and we will find an appointment time that fits your corporate or family schedule.`,
+Our neighbors in Richardson along the Telecom Corridor face similar desk-work pain profiles — if you are closer to the US-75 and Campbell Road area, that page may also be useful. To schedule care tailored to Plano's pace, [contact our office](/contact/) and we will find an appointment time that fits your corporate or family schedule.`,
     localFacts: 'Plano is the largest city in Collin County with a population of approximately 290,000. Home to several Fortune 500 companies and regularly ranked among the safest and most livable cities in Texas.',
     nearbyLandmarks: ['Arbor Hills Nature Preserve', 'Legacy West', 'The Shops at Legacy', 'Haggard Park', 'Plano Balloon Festival grounds'],
     population: '290,000',
@@ -133,7 +133,7 @@ Las Colinas, by contrast, is home to headquarters for ExxonMobil, Celanese, and 
 
 **Most Common Pain Conditions in Irving**
 
-Occupational [back pain](/conditions/back-pain/) and rotator cuff injuries dominate among Irving's airport and warehouse workforce. Las Colinas professionals present heavily with [neck pain](/conditions/neck-pain/) and upper trapezius myofascial pain from screen-intensive work. Irving's large Hispanic community — particularly in Heritage District and Valley Ranch — benefits from our fully bilingual Spanish-English care and benefits-verification support. Diabetic neuropathy is also prevalent across Irving's diverse demographics.
+Occupational [chronic back pain](/conditions/back-pain/) and rotator cuff injuries dominate among Irving's airport and warehouse workforce. Las Colinas professionals present heavily with neck pain and upper trapezius myofascial pain from screen-intensive work. Irving's large Hispanic community — particularly in Heritage District and Valley Ranch — benefits from our fully bilingual Spanish-English care and benefits-verification support. Diabetic neuropathy is also prevalent across Irving's diverse demographics.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Irving and Surrounding Communities</caption>
@@ -146,9 +146,9 @@ Occupational [back pain](/conditions/back-pain/) and rotator cuff injuries domin
 </tbody>
 </table>
 
-For airport workers with acute disc injuries, we often use [epidural steroid injections](/treatments/epidural-steroid-injection/) to reduce inflammation quickly so patients can return to modified duty while rehabilitation progresses. For Las Colinas professionals with chronic facet or myofascial pain, [trigger point injection](/treatments/trigger-point-injection/) and [physical therapy](/treatments/physical-therapy/) programs designed around demanding work schedules produce excellent results.
+For airport workers with acute disc injuries, we often use [epidural steroid injections](/treatments/epidural-steroid-injection/) to reduce inflammation quickly so patients can return to modified duty while rehabilitation progresses. For Las Colinas professionals with chronic facet or myofascial pain, trigger point injection and physical therapy programs designed around demanding work schedules produce excellent results.
 
-Irving shares borders with [Grand Prairie](/locations/grand-prairie/) to the south and [Carrollton](/locations/carrollton/) to the north — both communities we also serve. If you are ready to get started, [request an appointment](/request-appointment/) and our Irving-area team will see you as soon as possible.`,
+Irving shares borders with Grand Prairie to the south and Carrollton to the north — both communities we also serve. If you are ready to get started, [request an appointment](/request-appointment/) and our Irving-area team will see you as soon as possible.`,
     localFacts: 'Irving is a city of approximately 250,000 in Dallas County, home to the Las Colinas master-planned urban center and adjacent to Dallas/Fort Worth International Airport.',
     nearbyLandmarks: ['Las Colinas Urban Center', 'Lake Carolyn', 'Campion Trail', 'DFW International Airport', 'Toyota Music Factory'],
     population: '250,000',
@@ -182,7 +182,7 @@ The University of Texas at Arlington's 40,000-student campus brings a distinctly
 
 **Most Common Pain Conditions in Arlington**
 
-Arlington's entertainment and service economy drives high volumes of [knee pain](/conditions/knee-pain/) and plantar fasciitis from prolonged standing, lumbar muscle fatigue progressing to disc disease, and [shoulder pain](/conditions/shoulder-pain/) from repetitive overhead tasks in manufacturing. UTA's population contributes postural [neck pain](/conditions/neck-pain/) and carpal tunnel syndrome. River Legacy Parks along the Trinity River attracts cyclists and trail runners who present with overuse injuries. Weekend sports leagues — adult softball, soccer, and flag football — generate the acute sprains and strains typical of enthusiastic but undertrained adult athletes.
+Arlington's entertainment and service economy drives high volumes of [chronic knee pain](/conditions/knee-pain/) and plantar fasciitis from prolonged standing, lumbar muscle fatigue progressing to disc disease, and shoulder pain from repetitive overhead tasks in manufacturing. UTA's population contributes postural neck pain and carpal tunnel syndrome. River Legacy Parks along the Trinity River attracts cyclists and trail runners who present with overuse injuries. Weekend sports leagues — adult softball, soccer, and flag football — generate the acute sprains and strains typical of enthusiastic but undertrained adult athletes.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Arlington and Surrounding Communities</caption>
@@ -196,9 +196,9 @@ Arlington's entertainment and service economy drives high volumes of [knee pain]
 </tbody>
 </table>
 
-For Arlington's service and manufacturing workers with lumbar injuries, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce acute disc inflammation while return-to-work plans are finalized. For the aging population around North Arlington with knee osteoarthritis, [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) is a strong non-surgical option that stimulates actual tissue repair. Our neighbors in [Grand Prairie](/locations/grand-prairie/) to the east and [Irving](/locations/irving/) to the northeast face similar industrial injury patterns.
+For Arlington's service and manufacturing workers with lumbar injuries, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce acute disc inflammation while return-to-work plans are finalized. For the aging population around North Arlington with knee osteoarthritis, regenerative PRP therapy is a strong non-surgical option that stimulates actual tissue repair. Our neighbors in Grand Prairie to the east and Irving to the northeast face similar industrial injury patterns.
 
-To get started with care in Tarrant County, [contact us](/contact/) and we will build a treatment plan around Arlington's unique demands.`,
+To get started with care in Tarrant County, [contact our Dallas pain specialists](/contact/) and we will build a treatment plan around Arlington's unique demands.`,
     localFacts: 'Arlington is the largest city in Tarrant County and the seventh-largest city in Texas, with approximately 400,000 residents. Home to AT&T Stadium and Globe Life Field.',
     nearbyLandmarks: ['AT&T Stadium', 'Globe Life Field', 'River Legacy Parks', 'Six Flags Over Texas', 'UT Arlington campus'],
     population: '400,000',
@@ -232,7 +232,7 @@ The Star development — the Cowboys' 91-acre world headquarters — has made el
 
 **Most Common Pain Conditions in Frisco**
 
-Sports injuries — [knee pain](/conditions/knee-pain/) from ACL rehabilitation, patellar tendinopathy in adolescent jumpers, golf-related lumbar disc injuries, and shoulder overuse from pitching — are the defining pain category in Frisco. Among working adults, lumbar disc herniations and [sciatica](/conditions/sciatica/) from desk work and the weekend warrior pattern are the most frequent chronic conditions. At PGA Frisco, golf swing mechanics drive a distinctive cluster of lumbar and hip presentations. As Frisco's first generation of homeowners now enters their mid-fifties, early [arthritis](/conditions/arthritis/) in the knees and hips is an emerging trend.
+Sports injuries — [chronic knee pain](/conditions/knee-pain/) from ACL rehabilitation, patellar tendinopathy in adolescent jumpers, golf-related lumbar disc injuries, and shoulder overuse from pitching — are the defining pain category in Frisco. Among working adults, lumbar disc herniations and sciatica from desk work and the weekend warrior pattern are the most frequent chronic conditions. At PGA Frisco, golf swing mechanics drive a distinctive cluster of lumbar and hip presentations. As Frisco's first generation of homeowners now enters their mid-fifties, early arthritis in the knees and hips is an emerging trend.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Frisco and Surrounding Communities</caption>
@@ -246,9 +246,9 @@ Sports injuries — [knee pain](/conditions/knee-pain/) from ACL rehabilitation,
 </tbody>
 </table>
 
-For Frisco's active adults with lumbar disc injuries, we start with [epidural steroid injections](/treatments/epidural-steroid-injection/) to restore function, then layer in [physical therapy](/treatments/physical-therapy/) emphasizing core stability and movement pattern correction. For the growing population of Frisco adults with early knee osteoarthritis from years of running and recreational sports, [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) is an excellent way to stimulate cartilage health and delay or avoid joint replacement.
+For Frisco's active adults with lumbar disc injuries, we start with [epidural steroid injections](/treatments/epidural-steroid-injection/) to restore function, then layer in physical therapy emphasizing core stability and movement pattern correction. For the growing population of Frisco adults with early knee osteoarthritis from years of running and recreational sports, regenerative PRP therapy is an excellent way to stimulate cartilage health and delay or avoid joint replacement.
 
-Our neighbors in [McKinney](/locations/mckinney/) to the northeast also have a highly active, fast-growing demographic — if you are near US-380, that page may also serve you. To schedule care in Frisco, [request an appointment](/request-appointment/) and we will find a time that works around your busy schedule.`,
+Our neighbors in McKinney to the northeast also have a highly active, fast-growing demographic — if you are near US-380, that page may also serve you. To schedule care in Frisco, [request an appointment](/request-appointment/) and we will find a time that works around your busy schedule.`,
     localFacts: 'Frisco is one of the fastest-growing cities in the United States with approximately 220,000+ residents. Home to The Star (Cowboys HQ), PGA of America, and a thriving technology sector.',
     nearbyLandmarks: ['The Star at Frisco (Cowboys HQ)', 'PGA Frisco', 'Toyota Stadium', 'Stonebriar Centre', 'Frisco Discovery Center'],
     population: '220,000+',
@@ -282,7 +282,7 @@ Garland's demographics are among the most diverse in Texas. More than 40% of res
 
 **Most Common Pain Conditions in Garland**
 
-Occupational musculoskeletal conditions dominate: lumbar disc injuries from lifting in manufacturing and distribution, [shoulder pain](/conditions/shoulder-pain/) from repetitive overhead work on assembly lines, and knee damage from prolonged kneeling in maintenance and trades roles. Garland's working-class demographics — like much of industrial Dallas County — carry elevated rates of type 2 diabetes, making [diabetic neuropathy](/conditions/neuropathy/) a high-volume condition at our clinic. On the recreational side, Lake Ray Hubbard generates shoulder and back injuries from boating, and the Duck Creek Trail system brings us overuse running and cycling injuries.
+Occupational musculoskeletal conditions dominate: lumbar disc injuries from lifting in manufacturing and distribution, [chronic shoulder pain](/conditions/shoulder-pain/) from repetitive overhead work on assembly lines, and knee damage from prolonged kneeling in maintenance and trades roles. Garland's working-class demographics — like much of industrial Dallas County — carry elevated rates of type 2 diabetes, making diabetic neuropathy a high-volume condition at our clinic. On the recreational side, Lake Ray Hubbard generates shoulder and back injuries from boating, and the Duck Creek Trail system brings us overuse running and cycling injuries.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Garland and Surrounding Communities</caption>
@@ -296,9 +296,9 @@ Occupational musculoskeletal conditions dominate: lumbar disc injuries from lift
 </tbody>
 </table>
 
-For Garland's industrial workers with lumbar disc herniations, we provide [epidural steroid injections](/treatments/epidural-steroid-injection/) with detailed Texas DWC documentation for workers' compensation cases. For patients with chronic facet joint degeneration from years of physical labor, [radiofrequency ablation](/treatments/radiofrequency-ablation/) delivers durable relief — often twelve to eighteen months — without surgery. For neuropathy patients, early intervention with appropriate medications and, in severe cases, [spinal cord stimulation](/treatments/spinal-cord-stimulation/) can dramatically improve quality of life.
+For Garland's industrial workers with lumbar disc herniations, we provide [epidural steroid injections](/treatments/epidural-steroid-injection/) with detailed Texas DWC documentation for workers' compensation cases. For patients with chronic facet joint degeneration from years of physical labor, radiofrequency ablation delivers durable relief — often twelve to eighteen months — without surgery. For neuropathy patients, early intervention with appropriate medications and, in severe cases, spinal cord stimulation can dramatically improve quality of life.
 
-Neighboring [Mesquite](/locations/mesquite/) to the south and [Richardson](/locations/richardson/) to the northwest are also communities we serve. To schedule care in Garland, [contact our clinic](/contact/) and our bilingual team will assist you from the first call.`,
+Neighboring Mesquite to the south and Richardson to the northwest are also communities we serve. To schedule care in Garland, [contact our clinic](/contact/) and our bilingual team will assist you from the first call.`,
     localFacts: 'Garland is a city of approximately 240,000 in Dallas County, known for its manufacturing sector, Lake Ray Hubbard frontage, and high ethnic diversity.',
     nearbyLandmarks: ['Lake Ray Hubbard', 'Firewheel Town Center', 'Duck Creek Trail', 'Granville Arts Center', 'DART Garland Station'],
     population: '240,000',
@@ -332,7 +332,7 @@ The Mesquite Championship Rodeo is more than an event — it is a community inst
 
 **Most Common Pain Conditions in Mesquite**
 
-[Back pain](/conditions/back-pain/) from occupational lifting and driving is the single most common presentation from Mesquite's workforce. Older Mesquite residents — particularly those who spent working decades in physically demanding trades — often present with multilevel lumbar disease, severe knee osteoarthritis, and peripheral [neuropathy](/conditions/neuropathy/). Rodeo and equestrian injuries are a distinctive local presentation. Mesquite's elevated diabetes prevalence in its lower-income and Hispanic communities drives meaningful neuropathy volume. Construction workers present with [shoulder pain](/conditions/shoulder-pain/) from overhead work and knee damage from years of kneeling.
+[Chronic back pain](/conditions/back-pain/) from occupational lifting and driving is the single most common presentation from Mesquite's workforce. Older Mesquite residents — particularly those who spent working decades in physically demanding trades — often present with multilevel lumbar disease, severe knee osteoarthritis, and peripheral neuropathy. Rodeo and equestrian injuries are a distinctive local presentation. Mesquite's elevated diabetes prevalence in its lower-income and Hispanic communities drives meaningful neuropathy volume. Construction workers present with shoulder pain from overhead work and knee damage from years of kneeling.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Mesquite and Surrounding Communities</caption>
@@ -345,9 +345,9 @@ The Mesquite Championship Rodeo is more than an event — it is a community inst
 </tbody>
 </table>
 
-For Mesquite's industrial workers with acute lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce acute inflammation and allow return to modified duty during rehabilitation. For older residents with severe chronic facet joint pain from decades of physical work, [radiofrequency ablation](/treatments/radiofrequency-ablation/) provides the kind of durable, surgery-free relief that fits a blue-collar lifestyle. For neuropathy patients, we coordinate closely with endocrinologists and podiatrists to address the full picture of diabetic pain.
+For Mesquite's industrial workers with acute lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce acute inflammation and allow return to modified duty during rehabilitation. For older residents with severe chronic facet joint pain from decades of physical work, radiofrequency ablation provides the kind of durable, surgery-free relief that fits a blue-collar lifestyle. For neuropathy patients, we coordinate closely with endocrinologists and podiatrists to address the full picture of diabetic pain.
 
-Our neighbors in [Garland](/locations/garland/) to the north and [Grand Prairie](/locations/grand-prairie/) to the west face similar working-class occupational injury patterns, though with different community demographics. To schedule care in Mesquite, [request an appointment](/request-appointment/) and our team will work around your shift schedule.`,
+Our neighbors in Garland to the north and Grand Prairie to the west face similar working-class occupational injury patterns, though with different community demographics. To schedule care in Mesquite, [request an appointment](/request-appointment/) and our team will work around your shift schedule.`,
     localFacts: 'Mesquite is a city of approximately 140,000 in Dallas County, known for the Mesquite Championship Rodeo and a strong manufacturing and logistics economy.',
     nearbyLandmarks: ['Mesquite Championship Rodeo', 'Palos Verdes Park', 'Mesquite Arts Center', 'Town East Mall', 'DART LBJ/Skillman Station (nearby)'],
     population: '140,000',
@@ -381,7 +381,7 @@ UTD's research and graduate community adds a dimension that most technology corr
 
 **Most Common Pain Conditions in Richardson**
 
-Cervical disc disease and tech neck are the defining occupational conditions of the Telecom Corridor workforce. Carpal tunnel syndrome and related wrist and forearm overuse conditions follow closely behind. Among UTD's student-athlete population, overuse running injuries and patellar tendinopathy are common. Richardson's excellent trail system — Cottonwood Trail, Spring Creek Natural Area — produces cycling knee injuries and runner's plantar fasciitis. The city's significant retiree population in its established western neighborhoods presents with [arthritis](/conditions/arthritis/) and spinal stenosis.
+Cervical disc disease and tech neck are the defining occupational conditions of the Telecom Corridor workforce. Carpal tunnel syndrome and related wrist and forearm overuse conditions follow closely behind. Among UTD's student-athlete population, overuse running injuries and patellar tendinopathy are common. Richardson's excellent trail system — Cottonwood Trail, Spring Creek Natural Area — produces cycling knee injuries and runner's plantar fasciitis. The city's significant retiree population in its established western neighborhoods presents with [arthritis joint pain](/conditions/arthritis/) and spinal stenosis.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Richardson and Surrounding Communities</caption>
@@ -394,9 +394,9 @@ Cervical disc disease and tech neck are the defining occupational conditions of 
 </tbody>
 </table>
 
-For Richardson's technology workers with cervical disc pain from tech neck, we combine [nerve block](/treatments/nerve-block/) procedures targeting the specific spinal levels involved with structured [physical therapy](/treatments/physical-therapy/) focused on deep cervical strengthening and postural re-education — addressing the source, not just the symptoms. For patients with sciatica from lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) resolve the majority of cases without surgery.
+For Richardson's technology workers with cervical disc pain from tech neck, we combine nerve block procedures targeting the specific spinal levels involved with structured physical therapy focused on deep cervical strengthening and postural re-education — addressing the source, not just the symptoms. For patients with sciatica from lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) resolve the majority of cases without surgery.
 
-Our neighbors in [Plano](/locations/plano/) to the north along the Dallas North Tollway face similar tech-corridor pain patterns. To schedule care in Richardson, [contact our office](/contact/) and our team will find an appointment time that accommodates your work demands.`,
+Our neighbors in Plano to the north along the Dallas North Tollway face similar tech-corridor pain patterns. To schedule care in Richardson, [contact our office](/contact/) and our team will find an appointment time that accommodates your work demands.`,
     localFacts: 'Richardson is a city of approximately 120,000 at the northern edge of Dallas County, home to the Telecom Corridor tech hub and the University of Texas at Dallas.',
     nearbyLandmarks: ['UT Dallas campus', 'Telecom Corridor', 'Cottonwood Trail', 'Spring Creek Natural Area', 'Richardson Square Mall'],
     population: '120,000',
@@ -430,7 +430,7 @@ Carrollton's Korean-American community — one of the largest in Texas, concentr
 
 **Most Common Pain Conditions in Carrollton**
 
-Carrollton's technology and distribution workforce generates high volumes of [neck pain](/conditions/neck-pain/) from screen work and lumbar [back pain](/conditions/back-pain/) from combined desk and driving exposure. The distribution and light manufacturing sector produces occupational shoulder injuries and lumbar disc herniations from loading and materials handling. Carrollton's established older neighborhoods — Indian Creek, Prestonwood Colony — have a significant aging population presenting with spinal stenosis, [arthritis](/conditions/arthritis/), and peripheral neuropathy. Elm Fork Athletic Complex Trail and McInnish Park draw recreational cyclists and youth sport participants with overuse injuries.
+Carrollton's technology and distribution workforce generates high volumes of [chronic neck pain](/conditions/neck-pain/) from screen work and lumbar back pain from combined desk and driving exposure. The distribution and light manufacturing sector produces occupational shoulder injuries and lumbar disc herniations from loading and materials handling. Carrollton's established older neighborhoods — Indian Creek, Prestonwood Colony — have a significant aging population presenting with spinal stenosis, arthritis, and peripheral neuropathy. Elm Fork Athletic Complex Trail and McInnish Park draw recreational cyclists and youth sport participants with overuse injuries.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Carrollton and Surrounding Communities</caption>
@@ -444,9 +444,9 @@ Carrollton's technology and distribution workforce generates high volumes of [ne
 </tbody>
 </table>
 
-For Carrollton's corporate workers with facet joint pain from desk-and-commute spinal loading, we often achieve excellent results with [radiofrequency ablation](/treatments/radiofrequency-ablation/) — a minimally invasive procedure that provides durable relief without surgery or opioids. For older Carrollton residents with knee osteoarthritis, [joint injection](/treatments/joint-injection/) and [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) can meaningfully reduce pain and preserve function without surgery.
+For Carrollton's corporate workers with facet joint pain from desk-and-commute spinal loading, we often achieve excellent results with radiofrequency ablation — a minimally invasive procedure that provides durable relief without surgery or opioids. For older Carrollton residents with knee osteoarthritis, joint injection and [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) can meaningfully reduce pain and preserve function without surgery.
 
-Our neighbors in [Irving](/locations/irving/) to the south and [Lewisville](/locations/lewisville/) to the northwest also sit along the I-35E corridor and face similar pain patterns. To schedule care in Carrollton, [request an appointment](/request-appointment/) and we will fit you in promptly.`,
+Our neighbors in Irving to the south and Lewisville to the northwest also sit along the I-35E corridor and face similar pain patterns. To schedule care in Carrollton, [request an appointment](/request-appointment/) and we will fit you in promptly.`,
     localFacts: 'Carrollton is a city of approximately 135,000 at the intersection of Dallas, Denton, and Collin counties, with a significant Korean-American community and diverse economy.',
     nearbyLandmarks: ['McInnish Sports Complex', 'A.W. Perry Homestead Museum', 'Old Town Carrollton Square', 'Elm Fork Athletic Complex', 'DART Carrollton Station'],
     population: '135,000',
@@ -480,7 +480,7 @@ Collin County's equestrian culture is stronger in and around McKinney than anywh
 
 **Most Common Pain Conditions in McKinney**
 
-McKinney's active outdoor culture drives [knee pain](/conditions/knee-pain/) from trail running and cycling at Towne Lake, and [shoulder pain](/conditions/shoulder-pain/) from the thriving tennis and pickleball scene at Craig Ranch. Young families with children in McKinney's competitive youth sports programs generate growth-plate stress injuries in adolescents and weekend-warrior acute injuries in the parents coaching them. McKinney's rapidly growing 55-plus community presents with [arthritis](/conditions/arthritis/), spinal stenosis, and [fibromyalgia](/conditions/fibromyalgia/). US-75 commuters arrive with lumbar facet pain from prolonged driving.
+McKinney's active outdoor culture drives [chronic knee pain](/conditions/knee-pain/) from trail running and cycling at Towne Lake, and shoulder pain from the thriving tennis and pickleball scene at Craig Ranch. Young families with children in McKinney's competitive youth sports programs generate growth-plate stress injuries in adolescents and weekend-warrior acute injuries in the parents coaching them. McKinney's rapidly growing 55-plus community presents with arthritis, spinal stenosis, and fibromyalgia. US-75 commuters arrive with lumbar facet pain from prolonged driving.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving McKinney and Surrounding Communities</caption>
@@ -494,9 +494,9 @@ McKinney's active outdoor culture drives [knee pain](/conditions/knee-pain/) fro
 </tbody>
 </table>
 
-For McKinney's active adults with knee osteoarthritis from years of running, cycling, or recreational sports, [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) stimulates the cartilage repair process and can meaningfully delay or eliminate the need for knee replacement. For lumbar disc herniation in US-75 commuters, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce acute disc inflammation while rehabilitation restores core stability. For McKinney's growing senior population with facet arthritis, [radiofrequency ablation](/treatments/radiofrequency-ablation/) provides durable, medication-free relief.
+For McKinney's active adults with knee osteoarthritis from years of running, cycling, or recreational sports, [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) stimulates the cartilage repair process and can meaningfully delay or eliminate the need for knee replacement. For lumbar disc herniation in US-75 commuters, epidural steroid injections reduce acute disc inflammation while rehabilitation restores core stability. For McKinney's growing senior population with facet arthritis, radiofrequency ablation provides durable, medication-free relief.
 
-Our neighbors in [Frisco](/locations/frisco/) to the south along the Dallas North Tollway share a similarly active, family-oriented demographic. To schedule care in McKinney, [request an appointment](/request-appointment/) — same-day and next-day slots are frequently available.`,
+Our neighbors in Frisco to the south along the Dallas North Tollway share a similarly active, family-oriented demographic. To schedule care in McKinney, [request an appointment](/request-appointment/) — same-day and next-day slots are frequently available.`,
     localFacts: 'McKinney is the county seat of Collin County with nearly 200,000 residents. Repeatedly ranked among the best places to live in America and one of the fastest-growing cities in the United States.',
     nearbyLandmarks: ['Historic Downtown McKinney', 'Heard Natural Science Museum', 'Towne Lake Recreation Area', 'Craig Ranch Regional Park', 'Texas Health Presbyterian McKinney'],
     population: '200,000',
@@ -530,7 +530,7 @@ SH-360, which bisects Grand Prairie north to south, connects a remarkably divers
 
 **Most Common Pain Conditions in Grand Prairie**
 
-Occupational [back pain](/conditions/back-pain/) and rotator cuff injuries from aerospace and warehouse work are Grand Prairie's most common pain presentations. Grand Prairie's diverse demographics — substantial Hispanic, Black, and Vietnamese communities — bring elevated rates of type 2 diabetes and its companion condition, [diabetic neuropathy](/conditions/neuropathy/). Joe Pool Lake recreation drives [shoulder pain](/conditions/shoulder-pain/) from water sports and [knee pain](/conditions/knee-pain/) from cycling. Grand Prairie's older blue-collar workforce presents with the cumulative arthritic and disc disease of long working lives.
+Occupational [chronic back pain](/conditions/back-pain/) and rotator cuff injuries from aerospace and warehouse work are Grand Prairie's most common pain presentations. Grand Prairie's diverse demographics — substantial Hispanic, Black, and Vietnamese communities — bring elevated rates of type 2 diabetes and its companion condition, diabetic neuropathy. Joe Pool Lake recreation drives shoulder pain from water sports and knee pain from cycling. Grand Prairie's older blue-collar workforce presents with the cumulative arthritic and disc disease of long working lives.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Grand Prairie and Surrounding Communities</caption>
@@ -544,9 +544,9 @@ Occupational [back pain](/conditions/back-pain/) and rotator cuff injuries from 
 </tbody>
 </table>
 
-For Grand Prairie's industrial workers with acute lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce inflammation and facilitate return to modified duty while rehabilitation proceeds. For the growing population of older Grand Prairie residents with chronic facet joint pain from years of physical work, [radiofrequency ablation](/treatments/radiofrequency-ablation/) delivers durable relief without surgery. Our bilingual Spanish-English team serves Grand Prairie's large Hispanic community with full consultations and documentation in Spanish.
+For Grand Prairie's industrial workers with acute lumbar disc herniations, [epidural steroid injections](/treatments/epidural-steroid-injection/) reduce inflammation and facilitate return to modified duty while rehabilitation proceeds. For the growing population of older Grand Prairie residents with chronic facet joint pain from years of physical work, radiofrequency ablation delivers durable relief without surgery. Our bilingual Spanish-English team serves Grand Prairie's large Hispanic community with full consultations and documentation in Spanish.
 
-Our neighbors in [Arlington](/locations/arlington/) to the west and [Mesquite](/locations/mesquite/) to the east share Grand Prairie's blue-collar, industrially shaped demographics. To schedule care in Grand Prairie, [contact our office](/contact/) and we will find an appointment that fits your schedule.`,
+Our neighbors in Arlington to the west and Mesquite to the east share Grand Prairie's blue-collar, industrially shaped demographics. To schedule care in Grand Prairie, [contact our office](/contact/) and we will find an appointment that fits your schedule.`,
     localFacts: 'Grand Prairie spans Dallas, Tarrant, and Ellis counties with approximately 200,000 residents. Home to Epic Waters, Lone Star Park, and a major logistics and manufacturing economy.',
     nearbyLandmarks: ['Epic Waters Indoor Waterpark', 'Lone Star Park at Grand Prairie', 'Joe Pool Lake', 'Lynn Creek Marina', 'Grand Prairie Premium Outlets'],
     population: '200,000',
@@ -580,7 +580,7 @@ Beyond the university campuses, Denton sits on I-35E — the long-haul corridor 
 
 **Most Common Pain Conditions in Denton**
 
-[Back pain](/conditions/back-pain/) and lumbar disc disease from driving and desk work are the most common presentations across Denton's diverse workforce. Student athletes present with [sciatica](/conditions/sciatica/), knee overuse injuries, and shoulder problems. UNT and TWU students present with postural neck pain from heavy study loads. Denton's arts community — musicians and performers — brings instrument-specific wrist, hand, and [shoulder pain](/conditions/shoulder-pain/) that requires nuanced care. As Denton County grows and its population ages, knee and hip [arthritis](/conditions/arthritis/) in the 55-plus population is a rising trend.
+[Chronic back pain](/conditions/back-pain/) and lumbar disc disease from driving and desk work are the most common presentations across Denton's diverse workforce. Student athletes present with sciatica, knee overuse injuries, and shoulder problems. UNT and TWU students present with postural neck pain from heavy study loads. Denton's arts community — musicians and performers — brings instrument-specific wrist, hand, and shoulder pain that requires nuanced care. As Denton County grows and its population ages, knee and hip arthritis in the 55-plus population is a rising trend.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Denton and Surrounding Communities</caption>
@@ -594,9 +594,9 @@ Beyond the university campuses, Denton sits on I-35E — the long-haul corridor 
 </tbody>
 </table>
 
-For Denton's professional drivers with chronic lumbar disc pain, [epidural steroid injections](/treatments/epidural-steroid-injection/) combined with ergonomic seating guidance can substantially reduce pain without requiring time off the road. For UNT student athletes with acute joint injuries, [trigger point injection](/treatments/trigger-point-injection/) and [physical therapy](/treatments/physical-therapy/) allow continued training with appropriate restrictions. For Denton County's growing arthritic population, [joint injection](/treatments/joint-injection/) programs provide ongoing relief while avoiding premature surgery.
+For Denton's professional drivers with chronic lumbar disc pain, [epidural steroid injections](/treatments/epidural-steroid-injection/) combined with ergonomic seating guidance can substantially reduce pain without requiring time off the road. For UNT student athletes with acute joint injuries, trigger point injection and physical therapy allow continued training with appropriate restrictions. For Denton County's growing arthritic population, joint injection programs provide ongoing relief while avoiding premature surgery.
 
-Our neighbors in [Lewisville](/locations/lewisville/) to the south along I-35E are also part of the Denton County community we serve. To schedule care in Denton, [request an appointment](/request-appointment/) and we will build a plan around your North Texas schedule.`,
+Our neighbors in Lewisville to the south along I-35E are also part of the Denton County community we serve. To schedule care in Denton, [request an appointment](/request-appointment/) and we will build a plan around your North Texas schedule.`,
     localFacts: 'Denton is a college town of approximately 130,000+ in Denton County, home to University of North Texas, Texas Woman\'s University, and a nationally recognized arts scene.',
     nearbyLandmarks: ['University of North Texas', 'Texas Woman\'s University', 'Denton Arts & Jazz Festival grounds', 'Lake Lewisville', 'Denton Square'],
     population: '130,000+',
@@ -630,7 +630,7 @@ Lewisville's workforce is diverse in ways that directly shape its pain patterns.
 
 **Most Common Pain Conditions in Lewisville**
 
-Lake-recreational [shoulder pain](/conditions/shoulder-pain/) from water sports is a signature Lewisville presentation — rotator cuff injuries and labral damage from watersport tow lines are far more common here than in inland DFW cities. Healthcare worker [back pain](/conditions/back-pain/) from patient handling is a second major category. Long I-35E and SH-121 commuters present with lumbar facet disease and cervical disc degeneration from sustained driving posture. Lewisville's active cycling and mountain biking community generates [knee pain](/conditions/knee-pain/) and wrist injuries. As the city's first homeowner generation reaches their mid-fifties, knee and hip [arthritis](/conditions/arthritis/) is a growing trend.
+Lake-recreational [chronic shoulder pain](/conditions/shoulder-pain/) from water sports is a signature Lewisville presentation — rotator cuff injuries and labral damage from watersport tow lines are far more common here than in inland DFW cities. Healthcare worker back pain from patient handling is a second major category. Long I-35E and SH-121 commuters present with lumbar facet disease and cervical disc degeneration from sustained driving posture. Lewisville's active cycling and mountain biking community generates knee pain and wrist injuries. As the city's first homeowner generation reaches their mid-fifties, knee and hip arthritis is a growing trend.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Serving Lewisville and Surrounding Communities</caption>
@@ -644,9 +644,9 @@ Lake-recreational [shoulder pain](/conditions/shoulder-pain/) from water sports 
 </tbody>
 </table>
 
-For Lewisville's water sports athletes with shoulder injuries, ultrasound-guided [nerve block](/treatments/nerve-block/) and [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) can restore rotator cuff function without surgery in many cases. For healthcare workers with occupational lumbar injuries, [epidural steroid injections](/treatments/epidural-steroid-injection/) combined with functional rehabilitation focused on patient-handling mechanics address both the pain and its occupational cause. For Lewisville's long-distance commuters with chronic facet pain, [radiofrequency ablation](/treatments/radiofrequency-ablation/) provides the kind of durable, opioid-free relief that fits a demanding work life.
+For Lewisville's water sports athletes with shoulder injuries, ultrasound-guided nerve block and [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) can restore rotator cuff function without surgery in many cases. For healthcare workers with occupational lumbar injuries, epidural steroid injections combined with functional rehabilitation focused on patient-handling mechanics address both the pain and its occupational cause. For Lewisville's long-distance commuters with chronic facet pain, radiofrequency ablation provides the kind of durable, opioid-free relief that fits a demanding work life.
 
-Our neighbors in [Carrollton](/locations/carrollton/) to the south and [Denton](/locations/denton/) to the north are also well within our service area. To schedule care in Lewisville, [contact our office](/contact/) — same-day appointments are frequently available for Lewisville residents.`,
+Our neighbors in Carrollton to the south and Denton to the north are also well within our service area. To schedule care in Lewisville, [contact our office](/contact/) — same-day appointments are frequently available for Lewisville residents.`,
     localFacts: 'Lewisville is a city of approximately 110,000 in Denton County, known for Lake Lewisville State Park and its central DFW location at the intersection of I-35E and SH-121.',
     nearbyLandmarks: ['Lake Lewisville State Park', 'Vista Ridge Mall', 'Medical City Lewisville', 'Lewisville Lake Environmental Learning Area', 'DART Trinity Mills Station (nearby)'],
     population: '110,000',

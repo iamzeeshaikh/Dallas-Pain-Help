@@ -60,9 +60,9 @@ Most patients leave their first visit with a clear diagnosis, a treatment plan, 
 
 We understand that every day in pain is a day lost from family, work, and the activities that make life in Dallas special — whether that's a round at one of the Metroplex's many golf courses, a Saturday at Klyde Warren Park, or simply lifting your kids without wincing. That's why we prioritize fast access: same-day and next-day appointments are frequently available, and our bilingual staff (English and Spanish) ensures every patient feels understood.
 
-[Physical therapy](/treatments/physical-therapy/) plays a central role in our back pain program. After a diagnostic injection confirms the pain generator, we coordinate with local physical therapists who use McKenzie method, stabilization training, and manual therapy to build the strength and movement patterns that prevent recurrence.
+[Guided physical therapy](/treatments/physical-therapy/) plays a central role in our back pain program. After a diagnostic injection confirms the pain generator, we coordinate with local physical therapists who use McKenzie method, stabilization training, and manual therapy to build the strength and movement patterns that prevent recurrence.
 
-For patients with persistent facet-driven back pain, a [nerve block](/treatments/nerve-block/) procedure confirms the facet joint as the pain source and provides immediate relief. When nerve blocks prove effective, [radiofrequency ablation](/treatments/radiofrequency-ablation/) delivers 12 to 18 months of sustained relief by interrupting pain signals from the arthritic joint.
+For patients with persistent facet-driven back pain, a [nerve block procedure](/treatments/nerve-block/) confirms the facet joint as the pain source and provides immediate relief. When nerve blocks prove effective, radiofrequency ablation delivers 12 to 18 months of sustained relief by interrupting pain signals from the arthritic joint.
 
 Most major insurance plans are accepted, and our care coordinators verify your benefits before your first visit so there are no billing surprises.`,
     symptoms: ['Dull or sharp lumbar pain', 'Pain that radiates into the buttocks or legs', 'Stiffness after sitting or sleeping', 'Muscle spasms', 'Difficulty standing upright', 'Pain that worsens with bending or lifting'],
@@ -122,11 +122,11 @@ Not all neck pain requires specialist care. Acute muscle strain from sleeping aw
 
 **Treatment Options at Our Dallas Clinic**
 
-We start with the simplest, safest interventions — ergonomic counseling, [physical therapy](/treatments/physical-therapy/) referrals, and anti-inflammatory management — and escalate only when needed.
+We start with the simplest, safest interventions — ergonomic counseling, [guided physical therapy](/treatments/physical-therapy/) referrals, and anti-inflammatory management — and escalate only when needed.
 
 For cervical radiculopathy (nerve root compression), [cervical epidural steroid injections](/treatments/epidural-steroid-injection/) deliver corticosteroid directly to the inflamed nerve root, dramatically reducing pain and often providing months of relief. Most patients notice meaningful improvement within three to five days.
 
-Cervical facet joint injections and medial branch nerve blocks confirm the facet joint as the pain source and provide immediate relief. When those prove effective, [radiofrequency ablation](/treatments/radiofrequency-ablation/) offers longer-term benefit — typically 12 to 18 months — by interrupting pain signals from arthritic facet joints.
+Cervical facet joint injections and medial branch nerve blocks confirm the facet joint as the pain source and provide immediate relief. When those prove effective, [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) offers longer-term benefit — typically 12 to 18 months — by interrupting pain signals from arthritic facet joints.
 
 For persistent myofascial pain and trigger points in the upper trapezius or suboccipital muscles, [trigger point injections](/treatments/trigger-point-injection/) dissolve the muscle knotting that perpetuates the neck pain and headache cycle. Our goal is always to restore function, reduce pain medication dependence, and return you to full participation in Dallas life. We serve patients from Carrollton, Plano, and Richardson throughout the northern Metroplex.`,
     symptoms: ['Stiff neck limiting head rotation', 'Sharp or burning pain at the base of the skull', 'Radiating pain into the shoulder or arm', 'Headaches originating at the back of the head', 'Tingling or numbness in the hand or fingers', 'Muscle tightness across the shoulders'],
@@ -180,11 +180,11 @@ While most sciatica can be managed with urgent but non-emergency care, certain s
 
 **Sciatica Treatments Available in Dallas**
 
-Conservative treatment remains the first line: [physical therapy](/treatments/physical-therapy/) focusing on core stabilization, directional preference exercises, and nerve mobilization techniques can resolve many sciatica episodes, particularly when started early.
+Conservative treatment remains the first line: [guided physical therapy](/treatments/physical-therapy/) focusing on core stabilization, directional preference exercises, and nerve mobilization techniques can resolve many sciatica episodes, particularly when started early.
 
 When pain is severe or not responding to conservative care, [lumbar epidural steroid injections](/treatments/epidural-steroid-injection/) are remarkably effective — delivering anti-inflammatory medication directly to the inflamed nerve root. Most patients report significant improvement within three to five days of their injection.
 
-For chronic sciatica where ongoing nerve irritation persists despite injections, [selective nerve root blocks](/treatments/nerve-block/) both confirm the specific nerve involved and provide targeted relief. For patients who have failed multiple other treatments, [spinal cord stimulation](/treatments/spinal-cord-stimulation/) restores function through neuromodulation — interrupting pain signals before they reach the brain.
+For chronic sciatica where ongoing nerve irritation persists despite injections, [selective nerve root blocks](/treatments/nerve-block/) both confirm the specific nerve involved and provide targeted relief. For patients who have failed multiple other treatments, spinal cord stimulation restores function through neuromodulation — interrupting pain signals before they reach the brain.
 
 We see patients from across DFW — from Mesquite and Garland on the east side to Irving and Grand Prairie on the west. Sciatica that disrupts your work, your sleep, and your ability to enjoy Dallas's outdoor spaces like White Rock Lake Trail or the Katy Trail deserves prompt, expert attention.`,
     symptoms: ['Radiating leg pain from back to foot', 'Burning or electric sensation down the leg', 'Numbness or tingling in the leg or foot', 'Weakness in the affected leg', 'Pain worsened by sitting or standing', 'Difficulty walking or climbing stairs'],
@@ -239,13 +239,13 @@ Many herniated discs do reabsorb naturally over six to twelve weeks as the body'
 
 **Our Treatment Protocol**
 
-We begin conservatively: NSAIDs, muscle relaxants, activity modification, and [physical therapy](/treatments/physical-therapy/) focusing on traction, directional preference exercises, and core strengthening.
+We begin conservatively: NSAIDs, muscle relaxants, activity modification, and [guided physical therapy](/treatments/physical-therapy/) focusing on traction, directional preference exercises, and core strengthening.
 
 If pain remains poorly controlled after four to six weeks of conservative care, [epidural steroid injections](/treatments/epidural-steroid-injection/) deliver corticosteroids directly to the herniated segment to reduce nerve inflammation. These are performed under fluoroscopic guidance for precision and safety.
 
 For cases where identifying the specific compressed nerve root is diagnostically important, a [selective nerve root block](/treatments/nerve-block/) provides both confirmation and therapeutic benefit in a single procedure.
 
-For younger patients or those seeking to support tissue healing, [PRP therapy](/treatments/regenerative-prp-therapy/) introduces growth factors from your own blood to stimulate healing at the disc level. This is not appropriate for all patients, and our physicians assess candidacy carefully. For the minority who ultimately require surgery, we maintain referral relationships with trusted spine surgeons in Dallas, Plano, and the Medical District, and provide post-surgical pain management for a smooth recovery.`,
+For younger patients or those seeking to support tissue healing, [Regenerative PRP therapy](/treatments/regenerative-prp-therapy/) introduces growth factors from your own blood to stimulate healing at the disc level. This is not appropriate for all patients, and our physicians assess candidacy carefully. For the minority who ultimately require surgery, we maintain referral relationships with trusted spine surgeons in Dallas, Plano, and the Medical District, and provide post-surgical pain management for a smooth recovery.`,
     symptoms: ['Sharp back or neck pain at the herniation level', 'Radiating arm or leg pain', 'Numbness or tingling in extremities', 'Muscle weakness in the arm or leg', 'Pain worse with bending forward or coughing', 'Difficulty with fine motor tasks (cervical herniation)'],
     relatedTreatments: ['epidural-steroid-injection', 'nerve-block', 'regenerative-prp-therapy', 'physical-therapy'],
     relatedLocations: ['dallas', 'plano', 'frisco', 'mckinney'],
@@ -297,9 +297,9 @@ Untreated lumbar stenosis rarely improves on its own. Symptoms tend to worsen gr
 
 **Treatment at Our Dallas Clinic**
 
-Conservative management — [physical therapy](/treatments/physical-therapy/) emphasizing flexion-based exercises, aquatic therapy, and core strengthening — relieves symptoms for many patients and should always be the first step.
+Conservative management — [guided physical therapy](/treatments/physical-therapy/) emphasizing flexion-based exercises, aquatic therapy, and core strengthening — relieves symptoms for many patients and should always be the first step.
 
-[Epidural steroid injections](/treatments/epidural-steroid-injection/) reduce the neural inflammation that amplifies stenosis symptoms, often providing months of improved walking tolerance. For patients with significant facet joint contributions to their stenosis pain, [radiofrequency ablation](/treatments/radiofrequency-ablation/) of the medial branch nerves offers longer-lasting relief by interrupting pain signals from the arthritic joints.
+[Epidural steroid injections](/treatments/epidural-steroid-injection/) reduce the neural inflammation that amplifies stenosis symptoms, often providing months of improved walking tolerance. For patients with significant facet joint contributions to their stenosis pain, radiofrequency ablation of the medial branch nerves offers longer-lasting relief by interrupting pain signals from the arthritic joints.
 
 For patients with moderate-to-severe stenosis who are not surgical candidates or prefer to exhaust non-surgical options first, [spinal cord stimulation](/treatments/spinal-cord-stimulation/) has restored quality of life for many of our Dallas patients, allowing improved walking tolerance and dramatically reduced leg pain. We serve patients from across DFW including Denton, Lewisville, Carrollton, and throughout the northern suburbs.`,
     symptoms: ['Leg pain or cramping with walking', 'Relief when sitting or bending forward', 'Numbness or weakness in the legs', 'Difficulty with balance', 'Reduced walking distance before pain', 'Back pain with prolonged standing'],
@@ -330,7 +330,7 @@ For patients with moderate-to-severe stenosis who are not surgical candidates or
     intro: 'Arthritis is the nation\'s most common cause of disability, and millions in the Dallas–Fort Worth area live with daily joint pain. Our pain management specialists offer comprehensive, individually tailored arthritis care — from joint injections to regenerative therapies — to help you reclaim an active Dallas lifestyle.',
     body: `Arthritis encompasses more than 100 distinct conditions, but the two most common types seen at our Dallas clinic are osteoarthritis (OA) and rheumatoid arthritis (RA). Osteoarthritis — the "wear and tear" variety — results from cartilage breakdown and affects the knees, hips, hands, and spine. Rheumatoid arthritis is an autoimmune disease producing symmetric joint inflammation throughout the body and requires coordination with a rheumatologist. Getting the right diagnosis determines everything that follows.
 
-Dallas's active culture — Cowboys fans who tailgate, cyclists on the Katy Trail, golfers at Lakewood Country Club, and parents chasing kids through Klyde Warren Park — means our arthritis patients often push through pain for years before seeking help. The result is frequently more advanced joint damage by the time they arrive. We encourage earlier intervention: [joint injections](/treatments/joint-injection/) and regenerative therapies are most effective when cartilage is still present.
+Dallas's active culture — Cowboys fans who tailgate, cyclists on the Katy Trail, golfers at Lakewood Country Club, and parents chasing kids through Klyde Warren Park — means our arthritis patients often push through pain for years before seeking help. The result is frequently more advanced joint damage by the time they arrive. We encourage earlier intervention: [joint injection treatments](/treatments/joint-injection/) and regenerative therapies are most effective when cartilage is still present.
 
 **Types of Arthritis We Treat**
 
@@ -360,9 +360,9 @@ Osteoarthritis produces joint pain that worsens with activity and improves with 
 
 Corticosteroid joint injections are the gold standard for acute arthritis flares, providing rapid relief within days. For knee osteoarthritis, hyaluronic acid (viscosupplementation) lubricates the joint and reduces friction for months at a time.
 
-[PRP therapy](/treatments/regenerative-prp-therapy/) introduces growth factors from your own blood to stimulate cartilage repair — an excellent option for patients who cannot tolerate repeated steroids or who want to address the underlying tissue damage directly.
+[Regenerative PRP therapy](/treatments/regenerative-prp-therapy/) introduces growth factors from your own blood to stimulate cartilage repair — an excellent option for patients who cannot tolerate repeated steroids or who want to address the underlying tissue damage directly.
 
-[Radiofrequency ablation](/treatments/radiofrequency-ablation/) is particularly effective for knee and spinal arthritis — by interrupting the sensory nerves that transmit pain from arthritic joints, we provide 12 to 18 months of significant relief without steroid-related risks. [Physical therapy](/treatments/physical-therapy/) is essential alongside any injection treatment; stronger muscles around arthritic joints dramatically reduce load and slow cartilage breakdown. Our Dallas pain specialists work alongside rheumatologists and orthopedic surgeons throughout DFW to ensure complete, coordinated care.`,
+[Radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) is particularly effective for knee and spinal arthritis — by interrupting the sensory nerves that transmit pain from arthritic joints, we provide 12 to 18 months of significant relief without steroid-related risks. Physical therapy is essential alongside any injection treatment; stronger muscles around arthritic joints dramatically reduce load and slow cartilage breakdown. Our Dallas pain specialists work alongside rheumatologists and orthopedic surgeons throughout DFW to ensure complete, coordinated care.`,
     symptoms: ['Joint stiffness worse in the morning', 'Swelling and tenderness around joints', 'Deep aching pain in affected joints', 'Reduced range of motion', 'Grinding or clicking with joint movement', 'Fatigue with inflammatory arthritis'],
     relatedTreatments: ['joint-injection', 'radiofrequency-ablation', 'regenerative-prp-therapy', 'physical-therapy'],
     relatedLocations: ['dallas', 'plano', 'mckinney', 'frisco'],
@@ -405,7 +405,7 @@ The most important step in knee pain management is an accurate diagnosis. Osteoa
 
 **Genicular Nerve Ablation — A Breakthrough for Knee Arthritis**
 
-Genicular nerve [radiofrequency ablation](/treatments/radiofrequency-ablation/) has become one of our most requested procedures for knee osteoarthritis. By ablating the small sensory nerves that transmit pain signals from the arthritic knee joint, we provide 6 to 18 months of significant pain relief without steroid or surgical risks. This is particularly valuable for patients awaiting knee replacement, those who are not surgical candidates, or those who want to delay surgery while staying active.
+Genicular nerve [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) has become one of our most requested procedures for knee osteoarthritis. By ablating the small sensory nerves that transmit pain signals from the arthritic knee joint, we provide 6 to 18 months of significant pain relief without steroid or surgical risks. This is particularly valuable for patients awaiting knee replacement, those who are not surgical candidates, or those who want to delay surgery while staying active.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Knee Pain Conditions and Recommended Treatments</caption>
@@ -421,11 +421,11 @@ Genicular nerve [radiofrequency ablation](/treatments/radiofrequency-ablation/) 
 
 **Our Stepwise Knee Pain Protocol**
 
-We begin with a thorough evaluation including joint examination and gait analysis. For patients with knee arthritis and adequate cartilage remaining, [PRP injections](/treatments/regenerative-prp-therapy/) stimulate healing responses from your own growth factors and can delay arthritic progression.
+We begin with a thorough evaluation including joint examination and gait analysis. For patients with knee arthritis and adequate cartilage remaining, [Regenerative PRP injections](/treatments/regenerative-prp-therapy/) stimulate healing responses from your own growth factors and can delay arthritic progression.
 
-Corticosteroid [joint injections](/treatments/joint-injection/) provide rapid relief for inflammatory flares and are the most widely covered treatment across major insurance plans. Hyaluronic acid injections lubricate arthritic knee joints for longer-lasting benefit.
+Corticosteroid [joint injection treatments](/treatments/joint-injection/) provide rapid relief for inflammatory flares and are the most widely covered treatment across major insurance plans. Hyaluronic acid injections lubricate arthritic knee joints for longer-lasting benefit.
 
-[Physical therapy](/treatments/physical-therapy/) targeting quadriceps strengthening and patellar tracking is fundamental to lasting knee pain relief — stronger surrounding muscles reduce the load on the joint surface and stabilize movement patterns. All injections at our Dallas clinic are performed with image guidance for precision and safety.`,
+[Guided physical therapy](/treatments/physical-therapy/) targeting quadriceps strengthening and patellar tracking is fundamental to lasting knee pain relief — stronger surrounding muscles reduce the load on the joint surface and stabilize movement patterns. All injections at our Dallas clinic are performed with image guidance for precision and safety.`,
     symptoms: ['Pain with weight-bearing activities', 'Swelling or stiffness around the knee', 'Clicking, popping, or grinding sensation', 'Instability or buckling of the knee', 'Pain worsened by stairs or squatting', 'Morning stiffness that eases with movement'],
     relatedTreatments: ['joint-injection', 'regenerative-prp-therapy', 'radiofrequency-ablation', 'physical-therapy'],
     relatedLocations: ['dallas', 'irving', 'grand-prairie', 'arlington'],
@@ -484,9 +484,9 @@ Adhesive capsulitis progresses through three stages over one to three years if u
 
 **Our Shoulder Treatment Approach**
 
-For bursitis and impingement, subacromial [joint injections](/treatments/joint-injection/) provide rapid pain relief and allow meaningful participation in physical therapy. For rotator cuff tendinopathy and partial tears, [PRP therapy](/treatments/regenerative-prp-therapy/) delivers growth factors from your own blood directly to the damaged tendon — an excellent option for patients who want to avoid repeated steroids.
+For bursitis and impingement, subacromial [joint injection treatments](/treatments/joint-injection/) provide rapid pain relief and allow meaningful participation in physical therapy. For rotator cuff tendinopathy and partial tears, PRP therapy delivers growth factors from your own blood directly to the damaged tendon — an excellent option for patients who want to avoid repeated steroids.
 
-When muscle knots and trigger points in the neck and upper back perpetuate shoulder pain, [trigger point injections](/treatments/trigger-point-injection/) dissolve the myofascial component of the pain cycle. [Physical therapy](/treatments/physical-therapy/) is essential alongside any shoulder injection — strengthening the rotator cuff, improving scapular mechanics, and correcting posture prevents recurrence. Our Dallas physical therapy referral network includes specialists experienced in shoulder rehabilitation for patients across Plano, Garland, and Richardson.`,
+When muscle knots and trigger points in the neck and upper back perpetuate shoulder pain, [trigger point injections](/treatments/trigger-point-injection/) dissolve the myofascial component of the pain cycle. Physical therapy is essential alongside any shoulder injection — strengthening the rotator cuff, improving scapular mechanics, and correcting posture prevents recurrence. Our Dallas physical therapy referral network includes specialists experienced in shoulder rehabilitation for patients across Plano, Garland, and Richardson.`,
     symptoms: ['Pain with reaching overhead', 'Weakness when lifting the arm', 'Night pain disrupting sleep', 'Clicking or catching sensation', 'Limited range of motion', 'Pain at the front or side of the shoulder'],
     relatedTreatments: ['joint-injection', 'regenerative-prp-therapy', 'trigger-point-injection', 'physical-therapy'],
     relatedLocations: ['dallas', 'plano', 'richardson', 'garland'],
@@ -529,7 +529,7 @@ The clinical picture of headache disorders is complex. Cervicogenic headache ori
 
 **The Link Between Neck Problems and Migraines**
 
-A significant proportion of Dallas migraine patients have a cervical component contributing to their headache frequency and severity. Upper cervical facet joint dysfunction and myofascial trigger points in the suboccipital muscles perpetuate headache cycles. Treating these cervical generators through medial branch blocks and [nerve blocks](/treatments/nerve-block/) often substantially reduces migraine frequency — sometimes dramatically so.
+A significant proportion of Dallas migraine patients have a cervical component contributing to their headache frequency and severity. Upper cervical facet joint dysfunction and myofascial trigger points in the suboccipital muscles perpetuate headache cycles. Treating these cervical generators through [medial branch blocks and nerve blocks](/treatments/nerve-block/) often substantially reduces migraine frequency — sometimes dramatically so.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Headache Disorders and Interventional Treatments</caption>
@@ -551,7 +551,7 @@ Sphenopalatine ganglion (SPG) blocks deliver local anesthetic through a small ca
 
 For patients who qualify — those with 15 or more headache days per month — botulinum toxin administered as 31 injections to the head and neck every 12 weeks is FDA-approved for chronic migraine. Many Dallas patients experience a dramatic reduction in headache frequency within the first treatment cycle. We coordinate closely with Dallas-area neurologists to ensure a comprehensive plan combining interventional and pharmacological approaches.
 
-[Physical therapy](/treatments/physical-therapy/) targeting the cervical spine and suboccipital muscles is an underutilized tool for chronic headache. When the cervical component is addressed through manual therapy and postural correction, many patients see meaningful headache reduction alongside their other treatments.`,
+[Guided physical therapy](/treatments/physical-therapy/) targeting the cervical spine and suboccipital muscles is an underutilized tool for chronic headache. When the cervical component is addressed through manual therapy and postural correction, many patients see meaningful headache reduction alongside their other treatments.`,
     symptoms: ['Throbbing or pounding head pain', 'Nausea and vomiting', 'Sensitivity to light and sound', 'Visual aura before headache', 'Headaches lasting 4–72 hours', 'Pain at the base of the skull or behind the eye'],
     relatedTreatments: ['nerve-block', 'trigger-point-injection', 'physical-therapy'],
     relatedLocations: ['dallas', 'plano', 'frisco', 'denton'],
@@ -609,7 +609,7 @@ Evidence-based fibromyalgia management requires far more than a single medicatio
 
 **Our Multi-Modal Treatment Approach**
 
-Low-impact aerobic exercise has the strongest evidence base of any fibromyalgia treatment. We encourage patients to start with as little as five minutes of daily walking and build gradually — overexertion reliably triggers post-exertional pain flares. [Physical therapy](/treatments/physical-therapy/) with a therapist experienced in central sensitization is particularly valuable; aquatic therapy at DFW pools offers resistance without joint impact.
+Low-impact aerobic exercise has the strongest evidence base of any fibromyalgia treatment. We encourage patients to start with as little as five minutes of daily walking and build gradually — overexertion reliably triggers post-exertional pain flares. [Guided physical therapy](/treatments/physical-therapy/) with a therapist experienced in central sensitization is particularly valuable; aquatic therapy at DFW pools offers resistance without joint impact.
 
 For regional pain amplifiers — areas where myofascial trigger points contribute significantly to the patient's worst pain — [trigger point injections](/treatments/trigger-point-injection/) dissolve the local muscle knotting and reduce the pain signals feeding central sensitization.
 
@@ -674,9 +674,9 @@ For Dallas patients with diabetic neuropathy, optimal blood glucose management i
 
 Neuropathic pain requires medications that target nerve pain specifically — standard NSAIDs and acetaminophen are typically ineffective. Gabapentinoids (gabapentin, pregabalin) reduce abnormal nerve firing. Duloxetine is FDA-approved for diabetic peripheral neuropathy. Topical lidocaine patches and high-concentration capsaicin patches are excellent for localized areas, avoiding systemic side effects.
 
-For severe refractory neuropathic pain that has not responded adequately to medications, [spinal cord stimulation](/treatments/spinal-cord-stimulation/) provides meaningful relief for many patients — including those with diabetic and chemotherapy-induced neuropathy. [Nerve block](/treatments/nerve-block/) therapies are used for focal mononeuropathies and post-herpetic neuralgia affecting specific nerve distributions.
+For severe refractory neuropathic pain that has not responded adequately to medications, [spinal cord stimulation](/treatments/spinal-cord-stimulation/) provides meaningful relief for many patients — including those with diabetic and chemotherapy-induced neuropathy. Nerve block therapies are used for focal mononeuropathies and post-herpetic neuralgia affecting specific nerve distributions.
 
-[Physical therapy](/treatments/physical-therapy/) for balance training and fall prevention is critical for neuropathy patients at risk. We provide detailed education on foot care for diabetic neuropathy patients and coordinate with Dallas-area podiatrists and endocrinologists — serving patients from across Dallas, Garland, Mesquite, and surrounding communities.`,
+[Guided physical therapy](/treatments/physical-therapy/) for balance training and fall prevention is critical for neuropathy patients at risk. We provide detailed education on foot care for diabetic neuropathy patients and coordinate with Dallas-area podiatrists and endocrinologists — serving patients from across Dallas, Garland, Mesquite, and surrounding communities.`,
     symptoms: ['Burning or electric pain in feet or hands', 'Tingling or "pins and needles" sensation', 'Numbness or loss of sensation', 'Sensitivity to touch (allodynia)', 'Weakness in the feet or hands', 'Balance problems from loss of sensation'],
     relatedTreatments: ['spinal-cord-stimulation', 'nerve-block', 'physical-therapy'],
     relatedLocations: ['dallas', 'garland', 'mesquite', 'grand-prairie'],
@@ -721,7 +721,7 @@ Our pain management physicians treat pain in virtually every joint:
 
 **Choosing the Right Injection**
 
-Not all joint injections are the same. Corticosteroid injections work quickly and are excellent for inflammatory flares, but repeated use can affect cartilage over time. [PRP therapy](/treatments/regenerative-prp-therapy/) introduces your own growth factors to stimulate tissue healing and is better suited for tendon injuries and early cartilage damage. Hyaluronic acid injections lubricate arthritic knee joints. [Radiofrequency ablation](/treatments/radiofrequency-ablation/) of the sensory nerves supplying arthritic joints provides the longest-lasting benefit without the tissue effects of repeated steroids.
+Not all joint injections are the same. Corticosteroid injections work quickly and are excellent for inflammatory flares, but repeated use can affect cartilage over time. [Regenerative PRP therapy](/treatments/regenerative-prp-therapy/) introduces your own growth factors to stimulate tissue healing and is better suited for tendon injuries and early cartilage damage. Hyaluronic acid injections lubricate arthritic knee joints. Radiofrequency ablation of the sensory nerves supplying arthritic joints provides the longest-lasting benefit without the tissue effects of repeated steroids.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Joint-Specific Treatment Options</caption>
@@ -737,9 +737,9 @@ Not all joint injections are the same. Corticosteroid injections work quickly an
 
 **Our Joint Pain Treatment Philosophy**
 
-We use the least invasive, most targeted approach for each patient and each joint. A patient with early knee arthritis may need only a single [joint injection](/treatments/joint-injection/) and a home exercise program. A patient with advanced hip OA awaiting total hip replacement may benefit from a series of injections combined with radiofrequency ablation to remain comfortable until surgery. We meet each patient where they are.
+We use the least invasive, most targeted approach for each patient and each joint. A patient with early knee arthritis may need only a single [joint injection treatment](/treatments/joint-injection/) and a home exercise program. A patient with advanced hip OA awaiting total hip replacement may benefit from a series of injections combined with radiofrequency ablation to remain comfortable until surgery. We meet each patient where they are.
 
-[Physical therapy](/treatments/physical-therapy/) is essential alongside any injection treatment. Stronger muscles around arthritic joints reduce load on damaged cartilage, stabilize movement, and prevent injury patterns from recurring. Our Dallas clinic coordinates with physical therapy practices across the Metroplex — including in Plano, Irving, and Richardson — to provide complete joint care.`,
+[Guided physical therapy](/treatments/physical-therapy/) is essential alongside any injection treatment. Stronger muscles around arthritic joints reduce load on damaged cartilage, stabilize movement, and prevent injury patterns from recurring. Our Dallas clinic coordinates with physical therapy practices across the Metroplex — including in Plano, Irving, and Richardson — to provide complete joint care.`,
     symptoms: ['Aching or sharp joint pain', 'Swelling and warmth around the joint', 'Stiffness after rest', 'Reduced range of motion', 'Pain with weight-bearing or activity', 'Joint instability or giving-way'],
     relatedTreatments: ['joint-injection', 'regenerative-prp-therapy', 'radiofrequency-ablation', 'physical-therapy'],
     relatedLocations: ['dallas', 'plano', 'irving', 'richardson'],
@@ -797,11 +797,11 @@ Many Dallas patients who arrive dreading hip replacement leave with a realistic 
 
 **Treatment at Our Dallas Clinic**
 
-Hip joint injections — corticosteroid for acute relief or [PRP](/treatments/regenerative-prp-therapy/) for longer-term healing support — are performed under fluoroscopic or ultrasound guidance for accuracy. Greater trochanteric bursa injections are highly effective for lateral hip pain and often provide months of relief. Sacroiliac joint injections address the frequently overlooked SI joint source of posterior hip and buttock pain.
+Hip joint injections — corticosteroid for acute relief or [Regenerative PRP therapy](/treatments/regenerative-prp-therapy/) for longer-term healing support — are performed under fluoroscopic or ultrasound guidance for accuracy. Greater trochanteric bursa injections are highly effective for lateral hip pain and often provide months of relief. Sacroiliac joint injections address the frequently overlooked SI joint source of posterior hip and buttock pain.
 
-[Radiofrequency ablation](/treatments/radiofrequency-ablation/) of the hip joint sensory nerves provides 12 to 18 months of significant pain relief for hip arthritis patients — an excellent bridge to hip replacement or a long-term solution for those not pursuing surgery.
+[Radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) of the hip joint sensory nerves provides 12 to 18 months of significant pain relief for hip arthritis patients — an excellent bridge to hip replacement or a long-term solution for those not pursuing surgery.
 
-[Physical therapy](/treatments/physical-therapy/) focusing on hip abductor and external rotator strengthening reduces load on the arthritic joint and stabilizes the pelvis. Dallas residents from Arlington, Irving, and Grand Prairie can access hip pain care at our conveniently located clinic.`,
+[Guided physical therapy](/treatments/physical-therapy/) focusing on hip abductor and external rotator strengthening reduces load on the arthritic joint and stabilizes the pelvis. Dallas residents from Arlington, Irving, and Grand Prairie can access hip pain care at our conveniently located clinic.`,
     symptoms: ['Groin, lateral hip, or buttock pain', 'Pain when sitting for long periods', 'Difficulty putting on shoes and socks', 'Limp or altered gait', 'Reduced internal hip rotation', 'Pain that awakens from sleep on the affected side'],
     relatedTreatments: ['joint-injection', 'radiofrequency-ablation', 'regenerative-prp-therapy', 'physical-therapy'],
     relatedLocations: ['dallas', 'arlington', 'irving', 'grand-prairie'],
@@ -856,7 +856,7 @@ Diagnosis combines clinical examination (Phalen's test, Tinel's sign, carpal com
 
 Non-surgical treatment begins with neutral-position wrist splinting at night and ergonomic modifications that reduce repetitive wrist stress. A single corticosteroid injection into the carpal tunnel is highly effective for mild-to-moderate CTS and can provide three to six months of relief, with some milder cases achieving lasting resolution. We perform this under ultrasound guidance for precision and safety.
 
-For patients whose symptoms have a significant inflammatory component — such as those with rheumatoid arthritis or inflammatory tenosynovitis — a [nerve block](/treatments/nerve-block/) approach combined with splinting is appropriate before committing to surgery. [Physical therapy](/treatments/physical-therapy/) including nerve gliding exercises reduces median nerve adhesion within the carpal tunnel and complements injection treatment. We see patients from across the Metroplex including Richardson, Plano, and Carrollton for comprehensive carpal tunnel care.`,
+For patients whose symptoms have a significant inflammatory component — such as those with rheumatoid arthritis or inflammatory tenosynovitis — a [nerve block approach](/treatments/nerve-block/) combined with splinting is appropriate before committing to surgery. Physical therapy including nerve gliding exercises reduces median nerve adhesion within the carpal tunnel and complements injection treatment. We see patients from across the Metroplex including Richardson, Plano, and Carrollton for comprehensive carpal tunnel care.`,
     symptoms: ['Numbness and tingling in thumb and fingers', 'Wrist pain, especially at night', 'Weakness in grip strength', 'Dropping objects unexpectedly', 'Pain radiating up the forearm', 'Symptoms worse with phone use or driving'],
     relatedTreatments: ['nerve-block', 'joint-injection', 'physical-therapy'],
     relatedLocations: ['dallas', 'richardson', 'plano', 'carrollton'],
