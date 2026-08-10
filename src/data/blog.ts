@@ -284,7 +284,7 @@ Whichever path is right for you, both procedures share the same goal: meaningful
     slug: 'managing-arthritis-joint-pain-without-surgery',
     title: 'Managing Arthritis Joint Pain Without Surgery',
     metaTitle: 'Managing Arthritis Joint Pain Without Surgery in Dallas | Dallas Pain Help',
-    metaDescription: 'Arthritis does not have to mean joint replacement. Discover non-surgical treatments — injections, regenerative therapy, and more — that relieve arthritis pain in Dallas.',
+    metaDescription: 'Arthritis does not have to mean joint replacement. Non-surgical treatments — injections, regenerative therapy and more — that relieve pain.',
     category: 'Condition Guide',
     date: '2026-07-11',
     readTime: '7 min read',
