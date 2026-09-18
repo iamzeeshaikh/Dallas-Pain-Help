@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
-import sitemap from '@astrojs/sitemap';
+import flatSitemap from './integrations/flat-sitemap.mjs';
 
 export default defineConfig({
   site: 'https://dallaspainhelp.com',
@@ -11,11 +11,13 @@ export default defineConfig({
     plugins: [tailwindcss()]
   },
   integrations: [
-    sitemap({
+    flatSitemap({
+      site: 'https://dallaspainhelp.com',
       changefreq: 'weekly',
       priority: 0.7,
       lastmod: new Date('2026-07-10'),
-      filter: (page) => !page.includes('/thank-you/'),
+      // /thank-you/ is disallowed in robots.txt, so it stays out of the sitemap
+      exclude: ['/thank-you/'],
     })
   ]
 });
