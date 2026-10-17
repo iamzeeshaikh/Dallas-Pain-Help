@@ -34,13 +34,10 @@ const times = [
     <p class="text-sm text-slate-600 mb-5">{subheading}</p>
   )}
 
-  <!-- TODO: Wire this form to your CRM, email service, or Netlify Forms.
-       For Netlify Forms add: netlify data-netlify="true" netlify-honeypot="bot-field" to the <form> tag.
-       For other services, update the action attribute and add your endpoint URL. -->
   <form
     name="appointment-request"
     method="POST"
-    action="/thank-you/"
+    action="/api/lead"
     class="grid grid-cols-1 sm:grid-cols-2 gap-4"
     novalidate
     id="appointment-form"
@@ -182,6 +179,28 @@ const times = [
       return;
     }
     errorDiv?.classList.add('hidden');
-    // TODO: Add conversion tracking here (GA4 event, GTM trigger, etc.)
+    // Sent with fetch so a failure can be shown here; without JS the browser
+    // posts the form and the endpoint redirects to /thank-you/ itself.
+    e.preventDefault();
+    const button = form.querySelector('button[type="submit"]') as HTMLButtonElement | null;
+    if (button) button.disabled = true;
+    fetch(form.action, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>),
+    })
+      .then(async (r) => {
+        const out = await r.json().catch(() => ({}));
+        if (!r.ok || !out.ok) throw new Error(out.error || 'We could not send your request just now. Please call us.');
+        window.location.href = '/thank-you/';
+      })
+      .catch((err: Error) => {
+        if (button) button.disabled = false;
+        if (errorDiv) {
+          errorDiv.textContent = err.message;
+          errorDiv.classList.remove('hidden');
+          errorDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      });
   });
 </script>
