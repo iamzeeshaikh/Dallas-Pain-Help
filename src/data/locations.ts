@@ -444,6 +444,26 @@ Carrollton's technology and distribution workforce generates high volumes of [ch
 </tbody>
 </table>
 
+**Shoulder and Knee Pain: When Not to Wait for an Appointment**
+
+Some shoulder and knee symptoms need attention sooner than a routine visit. The signs below come from MedlinePlus, the National Library of Medicine's patient site, in its pages on [shoulder pain](https://medlineplus.gov/ency/article/003171.htm) and [knee pain](https://medlineplus.gov/ency/article/003187.htm).
+
+<table class="w-full text-sm border-collapse my-6">
+<caption class="text-left font-semibold text-slate-700 mb-2">Shoulder and knee signs listed by MedlinePlus</caption>
+<thead><tr class="bg-teal-50"><th class="border border-slate-200 px-3 py-2 text-left">Joint</th><th class="border border-slate-200 px-3 py-2 text-left">What you notice</th><th class="border border-slate-200 px-3 py-2 text-left">What MedlinePlus advises</th></tr></thead>
+<tbody>
+<tr><td class="border border-slate-200 px-3 py-2">Shoulder</td><td class="border border-slate-200 px-3 py-2">Sudden crushing pain or pressure, especially with shortness of breath, sweating or dizziness</td><td class="border border-slate-200 px-3 py-2">Call 911</td></tr>
+<tr class="bg-slate-50"><td class="border border-slate-200 px-3 py-2">Shoulder</td><td class="border border-slate-200 px-3 py-2">Severe injury with marked pain, swelling, bruising or bleeding</td><td class="border border-slate-200 px-3 py-2">Go to the emergency room</td></tr>
+<tr><td class="border border-slate-200 px-3 py-2">Shoulder</td><td class="border border-slate-200 px-3 py-2">Fever, swelling or redness, or pain beyond 2 to 4 weeks of home treatment</td><td class="border border-slate-200 px-3 py-2">Contact a health care provider</td></tr>
+<tr class="bg-slate-50"><td class="border border-slate-200 px-3 py-2">Knee</td><td class="border border-slate-200 px-3 py-2">You cannot put weight on it, or it looks misshapen</td><td class="border border-slate-200 px-3 py-2">Contact a health care provider</td></tr>
+<tr><td class="border border-slate-200 px-3 py-2">Knee</td><td class="border border-slate-200 px-3 py-2">Fever, redness or warmth around the joint, or a lot of swelling</td><td class="border border-slate-200 px-3 py-2">Contact a health care provider</td></tr>
+<tr class="bg-slate-50"><td class="border border-slate-200 px-3 py-2">Knee</td><td class="border border-slate-200 px-3 py-2">Pain, swelling, numbness or bluish color in the calf below it</td><td class="border border-slate-200 px-3 py-2">Contact a health care provider</td></tr>
+<tr><td class="border border-slate-200 px-3 py-2">Knee</td><td class="border border-slate-200 px-3 py-2">Still painful after 3 days of home treatment</td><td class="border border-slate-200 px-3 py-2">Contact a health care provider</td></tr>
+</tbody>
+</table>
+
+If none of those apply, our page on [shoulder pain causes and treatment options](/conditions/shoulder-pain/) explains the common diagnoses in more detail.
+
 For Carrollton's corporate workers with facet joint pain from desk-and-commute spinal loading, we often achieve excellent results with radiofrequency ablation — a minimally invasive procedure that provides durable relief without surgery or opioids. For older Carrollton residents with knee osteoarthritis, joint injection and [regenerative PRP therapy](/treatments/regenerative-prp-therapy/) can meaningfully reduce pain and preserve function without surgery.
 
 Our neighbors in Irving to the south and Lewisville to the northwest also sit along the I-35E corridor and face similar pain patterns. To schedule care in Carrollton, [request an appointment](/request-appointment/) and we will fit you in promptly.`,
@@ -593,6 +613,19 @@ Beyond the university campuses, Denton sits on I-35E — the long-haul corridor 
 <tr><td class="border border-slate-200 px-3 py-2">Sanger / Pilot Point (rural north)</td><td class="border border-slate-200 px-3 py-2">Agricultural workers; 30–40 min drive</td></tr>
 </tbody>
 </table>
+
+**Back and Neck Pain: Signs That Need Care Sooner**
+
+Some symptoms should not wait for a scheduled visit anywhere. MedlinePlus lists these in its guides to [acute low back pain](https://medlineplus.gov/ency/article/007425.htm) and [neck pain](https://medlineplus.gov/ency/article/003025.htm).
+
+- Get emergency care for a fever and headache with a neck too stiff to bring your chin to your chest
+- Get emergency care for neck pain with signs of a heart attack, such as shortness of breath, sweating, or arm or jaw pain
+- Call 911 if you cannot move an arm or hand after a fall, blow or injury to the neck
+- Contact a provider right away if you lose control of urine or stool
+- Contact a provider right away for back pain with weakness or numbness in the buttocks, thigh, leg or pelvis
+- Contact a provider right away for back pain after a severe fall or blow, or with an unexplained fever
+
+For neck pain without these signs, MedlinePlus suggests contacting a provider if it has not eased after a week of self-care. The [neck pain page](/conditions/neck-pain/) covers the usual causes.
 
 For Denton's professional drivers with chronic lumbar disc pain, [epidural steroid injections](/treatments/epidural-steroid-injection/) combined with ergonomic seating guidance can substantially reduce pain without requiring time off the road. For UNT student athletes with acute joint injuries, trigger point injection and physical therapy allow continued training with appropriate restrictions. For Denton County's growing arthritic population, joint injection programs provide ongoing relief while avoiding premature surgery.
 

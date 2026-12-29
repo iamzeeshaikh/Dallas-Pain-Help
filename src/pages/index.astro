@@ -312,6 +312,47 @@ const testimonials = [
     </div>
   </section>
 
+  <!-- Which symptoms should not wait, and what to have ready -->
+  <section class="py-20 bg-white" aria-labelledby="before-heading">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 id="before-heading" class="section-heading">Before You Request a Pain Management Appointment</h2>
+      <p class="mt-4 text-slate-600 leading-relaxed">
+        An online request is not the right route for every kind of pain. The table uses guidance from MedlinePlus, the
+        National Library of Medicine's patient site, on <a href="https://medlineplus.gov/ency/article/007425.htm" class="text-teal-700 underline">low back pain</a>,
+        <a href="https://medlineplus.gov/ency/article/003025.htm" class="text-teal-700 underline">neck pain</a> and
+        <a href="https://medlineplus.gov/ency/article/003171.htm" class="text-teal-700 underline">shoulder pain</a>.
+      </p>
+      <div class="mt-6 overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+          <thead><tr class="bg-teal-50"><th class="border border-slate-200 px-3 py-2 text-left">What you notice</th><th class="border border-slate-200 px-3 py-2 text-left">What to do</th></tr></thead>
+          <tbody>
+            {[
+              ['Crushing shoulder pain, or neck pain with shortness of breath, sweating, or arm or jaw pain', 'Call 911'],
+              ['Fever and headache with a neck too stiff to bring your chin to your chest', 'Get emergency care'],
+              ['Back pain with loss of control over urine or stool', 'Contact a health care provider right away'],
+              ['Back pain with weakness or numbness in the buttocks, thigh, leg or pelvis', 'Contact a health care provider right away'],
+              ['Back pain after a severe fall or blow, or with an unexplained fever', 'Contact a health care provider right away'],
+              ['Back pain that has lasted longer than 4 weeks', 'Contact a health care provider'],
+            ].map(([a, b]) => (
+              <tr><td class="border border-slate-200 px-3 py-2 text-slate-700">{a}</td><td class="border border-slate-200 px-3 py-2 font-medium text-slate-900">{b}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h3 class="mt-10 text-xl font-bold text-slate-900">Notes worth making first</h3>
+      <ul class="mt-4 list-disc pl-6 space-y-2 text-slate-600">
+        <li>Where the pain is, where it spreads, and when it began</li>
+        <li>What makes it better or worse, and what it stops you doing</li>
+        <li>Treatments you have already tried and what happened</li>
+        <li>Current medicines, including blood thinners</li>
+        <li>Dates of any X-ray, CT or MRI, and where the images are held</li>
+      </ul>
+      <p class="mt-6 text-slate-600 leading-relaxed">
+        If you are not sure what kind of doctor to see, our article on <a href="/blog/when-to-see-a-pain-management-specialist/" class="text-teal-700 underline">when to see a pain management specialist</a> goes through the usual reasons.
+      </p>
+    </div>
+  </section>
+
   <!-- ══════════════════════════════════════════════════════════
        TREATMENTS GRID
   ══════════════════════════════════════════════════════════ -->

@@ -39,6 +39,21 @@ Our Dallas pain clinic evaluates each patient comprehensively — beginning with
 - Sacroiliac joint dysfunction causing low-back and buttock pain
 - Poor posture from sedentary work environments
 
+**When Back Pain Needs Prompt Medical Attention**
+
+Most back pain is not an emergency, but some symptoms should be checked right away by any health care provider. According to [MedlinePlus on acute low back pain](https://medlineplus.gov/ency/article/007425.htm), these include:
+
+- Loss of control over urine or stool
+- Weakness or numbness in the buttocks, thigh, leg or pelvis
+- Difficulty walking or keeping your balance
+- Back pain after a severe blow or fall
+- Unexplained fever along with the back pain
+- Burning with urination, or blood in the urine
+- A history of cancer
+- Pain that is worse lying down or wakes you at night
+
+MedlinePlus also advises contacting a provider when an episode has lasted longer than 4 weeks, or feels different from and worse than earlier ones.
+
 **What to Expect at Your First Visit**
 
 At your initial consultation, our physician takes a complete history of your pain — when it started, what makes it better or worse, any prior treatments, and how it limits your daily life. A focused physical examination assesses range of motion, areas of tenderness, neurological function, and posture. If you've had recent imaging studies, we review them at your appointment. If new imaging is needed, we order it and discuss results with you directly — not through a portal message.
@@ -465,6 +480,15 @@ One of the most important principles in shoulder pain management is distinguishi
 - Glenohumeral osteoarthritis — cartilage loss in the shoulder ball-and-socket joint
 - Acromioclavicular (AC) joint pain — common after falls and in overhead athletes
 - Biceps tendinopathy — anterior shoulder pain from the long head of the biceps
+
+**When Shoulder Pain Is Urgent**
+
+Shoulder pain can come from somewhere other than the shoulder, including the heart. [MedlinePlus guidance on shoulder pain](https://medlineplus.gov/ency/article/003171.htm) separates it this way:
+
+- Call 911 for sudden pressure or crushing pain in the shoulder, especially if it spreads to the chest, jaw, arm or neck, or comes with shortness of breath, dizziness or sweating
+- Go to the emergency room after a severe injury if the shoulder is very painful, swollen, bruised or bleeding
+- Contact a provider for shoulder pain with fever, swelling or redness, or red or blue skin over the joint
+- Contact a provider if it hurts a lot even when someone else moves your arm, or if it lasts more than 2 to 4 weeks with home treatment
 
 **Frozen Shoulder — a Frequently Mismanaged Condition**
 
