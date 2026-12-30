@@ -15,7 +15,7 @@ export default defineConfig({
       site: 'https://dallaspainhelp.com',
       changefreq: 'weekly',
       priority: 0.7,
-      lastmod: new Date('2026-07-10'),
+      lastmod: new Date('2026-12-30'),
       // /thank-you/ is disallowed in robots.txt, so it stays out of the sitemap
       exclude: ['/thank-you/'],
     })

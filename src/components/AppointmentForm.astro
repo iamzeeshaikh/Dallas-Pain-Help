@@ -6,8 +6,8 @@ interface Props {
 }
 
 const {
-  heading = 'Request Your Appointment',
-  subheading = 'Same-day appointments often available. We\'ll confirm within 1 business hour.',
+  heading = 'Ask to Be Contacted',
+  subheading = 'Free to use. We try to pass your request to an independent pain provider in the Dallas area.',
   compact = false,
 } = Astro.props;
 
@@ -69,7 +69,7 @@ const times = [
           name="phone"
           required
           autocomplete="tel"
-          placeholder="(214) 555-0000"
+          placeholder="Your phone number"
           class="rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-shadow"
         />
       </div>
@@ -89,7 +89,7 @@ const times = [
 
       <!-- Condition -->
       <div class="flex flex-col gap-1.5">
-        <label for="appt-condition" class="text-sm font-medium text-slate-700">Reason for Visit <span class="text-red-500" aria-label="required">*</span></label>
+        <label for="appt-condition" class="text-sm font-medium text-slate-700">Type of Pain <span class="text-red-500" aria-label="required">*</span></label>
         <select
           id="appt-condition"
           name="condition"
@@ -103,7 +103,7 @@ const times = [
 
       <!-- Preferred Time -->
       <div class="flex flex-col gap-1.5 sm:col-span-2">
-        <label for="appt-time" class="text-sm font-medium text-slate-700">Preferred Appointment Time</label>
+        <label for="appt-time" class="text-sm font-medium text-slate-700">Best Time to Contact You</label>
         <select
           id="appt-time"
           name="preferred_time"
@@ -136,9 +136,10 @@ const times = [
           class="mt-0.5 h-4 w-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 shrink-0"
         />
         <label for="appt-consent" class="text-xs text-slate-500 leading-relaxed">
-          I consent to being contacted by Dallas Pain Help about my appointment request by phone or email.
-          I understand this is not an emergency service — for medical emergencies, call 911.
-          <!-- TODO: Add link to privacy policy before launch -->
+          I agree that Dallas Pain Help may contact me by phone or email about this request and may share the
+          details I enter with an independent pain provider, who may also contact me. The provider may pay
+          Dallas Pain Help for this. I understand that this website does not give medical advice and is not an
+          emergency service. For an emergency, call 911. See <a href="/privacy/" class="underline text-teal-700">how your details are shared</a>.
         </label>
       </div>
 
@@ -151,9 +152,9 @@ const times = [
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
           </svg>
-          Request My Appointment
+          Send My Request
         </button>
-        <p class="text-xs text-slate-500 text-center mt-2">We respond within 1 business hour · Your information is secure</p>
+        <p class="text-xs text-slate-500 text-center mt-2">Sending this form does not book an appointment or guarantee a match.</p>
       </div>
     </div>
   </form>
@@ -191,7 +192,7 @@ const times = [
     })
       .then(async (r) => {
         const out = await r.json().catch(() => ({}));
-        if (!r.ok || !out.ok) throw new Error(out.error || 'We could not send your request just now. Please call us.');
+        if (!r.ok || !out.ok) throw new Error(out.error || 'We could not send your request just now. Please try again in a few minutes.');
         window.location.href = '/thank-you/';
       })
       .catch((err: Error) => {

@@ -97,20 +97,14 @@ function renderBody(text: string): string {
   >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <span class="inline-block text-sm font-medium text-teal-200 mb-3">Pain Condition · Dallas, TX</span>
+        <span class="inline-block text-sm font-medium text-teal-200 mb-3">Pain Condition Guide</span>
         <h1 id="condition-heading" class="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
           {condition.heroHeading}
         </h1>
         <p class="text-xl text-teal-100 leading-relaxed mb-8">{condition.heroSubheading}</p>
         <div class="flex flex-col sm:flex-row gap-4">
           <a href="/request-appointment/" class="btn-primary py-4 px-8">
-            Request Appointment
-          </a>
-          <a href="tel:+12145550100" class="btn-white py-4 px-8">
-            <svg class="w-5 h-5 text-teal-700" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
-            </svg>
-            (214) 555-0100
+            Request Contact
           </a>
         </div>
       </div>
@@ -151,7 +145,7 @@ function renderBody(text: string): string {
             {conditionImages.map((src, i) => (
               <img
                 src={src}
-                alt={`${condition.name} treatment in Dallas, TX — Dallas Pain Help${conditionImages.length > 1 ? ` (${i + 1} of ${conditionImages.length})` : ''}`}
+                alt={`${condition.name} illustration${conditionImages.length > 1 ? ` (${i + 1} of ${conditionImages.length})` : ''}`}
                 class="rounded-2xl w-full h-auto shadow-sm"
                 width="1080"
                 height="1080"
@@ -217,8 +211,8 @@ function renderBody(text: string): string {
         <!-- Quick appointment form -->
         <div class="card p-6 sticky top-24">
           <AppointmentForm
-            heading="Request Appointment"
-            subheading="Same-day availability. Confirm within 1 hour."
+            heading="Ask to Be Contacted"
+            subheading="Free to use. This does not book an appointment."
             compact={true}
           />
         </div>
@@ -226,7 +220,7 @@ function renderBody(text: string): string {
         <!-- Locations -->
         {relatedLocationData.length > 0 && (
           <div class="card p-5">
-            <h3 class="font-bold text-slate-900 mb-3 text-sm">Serving These Dallas Areas</h3>
+            <h3 class="font-bold text-slate-900 mb-3 text-sm">Dallas-Area Pages</h3>
             <ul class="space-y-2">
               {relatedLocationData.map(l => (
                 <li>
@@ -247,9 +241,9 @@ function renderBody(text: string): string {
 
         <!-- Trust block -->
         <div style="background:linear-gradient(135deg,#0E5C63,#1A8A99)" class="rounded-2xl p-5 text-white">
-          <h3 class="font-bold mb-3 text-sm">Why Choose Dallas Pain Help?</h3>
+          <h3 class="font-bold mb-3 text-sm">What Dallas Pain Help Is</h3>
           <ul class="space-y-2.5">
-            {['Board-certified pain specialists', 'Same-day appointments available', 'Most insurance accepted', 'Minimally invasive approach', 'Bilingual care (EN/ES)'].map(item => (
+            {['A free information and matching service', 'Not a medical practice', 'Requests may go to an independent provider', 'We may be paid by providers', 'No promise of a match or a time'].map(item => (
               <li class="flex items-center gap-2 text-sm text-teal-100">
                 <svg class="w-4 h-4 text-coral-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
@@ -258,9 +252,6 @@ function renderBody(text: string): string {
               </li>
             ))}
           </ul>
-          <a href="tel:+12145550100" class="btn-white mt-4 w-full justify-center text-sm py-3">
-            Call (214) 555-0100
-          </a>
         </div>
       </aside>
     </div>

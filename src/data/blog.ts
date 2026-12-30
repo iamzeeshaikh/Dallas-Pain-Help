@@ -23,20 +23,20 @@ export const blogPosts: BlogPost[] = [
     slug: 'when-to-see-a-pain-management-specialist',
     title: 'When Should You See a Pain Management Specialist? A Dallas Guide',
     metaTitle: 'When to See a Pain Management Specialist in Dallas | Dallas Pain Help',
-    metaDescription: 'Not sure if your pain needs a specialist? Learn the 7 warning signs, what a pain management doctor does, and what to expect at your first Dallas appointment.',
+    metaDescription: 'Not sure if your pain needs a specialist? Learn the 7 warning signs, what a pain management doctor does, and what to expect at a first appointment.',
     category: 'Patient Guide',
     date: '2026-06-15',
     readTime: '7 min read',
     author: 'Dallas Pain Help',
     heroHeading: 'When Should You See a Pain Management Specialist?',
-    heroSubheading: 'The warning signs that your pain needs expert evaluation — and what happens once you make the call.',
+    heroSubheading: 'The warning signs that your pain needs a medical evaluation, and what happens at the first visit.',
     excerpt: 'Persistent pain is easy to dismiss until it starts controlling your day. Here are the clear signs it is time to see a pain management specialist in Dallas.',
     intro: 'Most people wait far too long before seeing a pain specialist — pushing through discomfort with over-the-counter pills, heating pads, and the hope that it will simply pass. But chronic pain rarely resolves on its own, and the longer it persists, the harder it can be to treat. Knowing when to escalate from self-care to professional evaluation is one of the most important decisions you can make for your long-term health.',
     body: `## What Does a Pain Management Specialist Do?
 
 A pain management specialist is a physician with advanced training in diagnosing and treating pain that has not responded to basic care. Rather than simply prescribing medication to mask symptoms, these doctors work to identify the exact structure generating your pain — a compressed nerve, an inflamed joint, a worn disc — and then target it directly.
 
-The goal is always the least-invasive effective treatment. For most patients, that means avoiding surgery through image-guided injections, nerve procedures, and coordinated physical therapy. If you are still unsure whether your symptoms qualify for specialist care, our overview of the [pain conditions we treat in Dallas](/conditions/) is a useful place to start.
+The goal is always the least-invasive effective treatment. For most patients, that means avoiding surgery through image-guided injections, nerve procedures, and coordinated physical therapy. If you are still unsure whether your symptoms qualify for specialist care, this overview of [pain conditions and their usual treatments](/conditions/) is a useful place to start.
 
 ## Seven Signs It's Time to See a Specialist
 
@@ -50,13 +50,13 @@ Some aches genuinely do fade with rest. Others are your body signaling a problem
 6. A noticeable loss of range of motion or difficulty with daily tasks
 7. Pain that returns repeatedly after a previous injury
 
-Radiating leg pain in particular — often a hallmark of [sciatica and pinched spinal nerves](/conditions/sciatica/) — deserves prompt evaluation, because early treatment produces dramatically better outcomes than waiting until the nerve is chronically irritated.
+Radiating leg pain in particular — often a hallmark of [sciatica and pinched spinal nerves](/conditions/sciatica/) — deserves prompt evaluation, because early treatment may help before the nerve becomes chronically irritated.
 
 ## What to Expect at Your First Visit
 
-Your first appointment is a conversation, not a procedure. The physician takes a complete history of your pain — when it began, what makes it better or worse, what you have already tried — followed by a focused physical exam that assesses movement, tenderness, and nerve function. Any recent imaging is reviewed on the spot.
+A first appointment is a conversation, not a procedure. The physician takes a complete history of your pain — when it began, what makes it better or worse, what you have already tried — followed by a focused physical exam that assesses movement, tenderness, and nerve function. Any recent imaging is reviewed on the spot.
 
-By the end of the visit, most patients have a clear diagnosis and a written treatment plan. When a procedure is appropriate, many receive same-day or next-day access to a first [diagnostic nerve block or injection](/treatments/nerve-block/), so relief can begin immediately rather than weeks later.
+By the end of the visit you should know the working diagnosis and the next step. When a procedure is appropriate, a physician may suggest a [diagnostic nerve block or injection](/treatments/nerve-block/) at a later visit.
 
 **A Typical First-Visit Timeline**
 
@@ -64,11 +64,11 @@ By the end of the visit, most patients have a clear diagnosis and a written trea
 - Hands-on physical and neurological examination
 - Review of existing imaging, or ordering of new studies if needed
 - A personalized, step-by-step treatment plan
-- Insurance verification handled by care coordinators before you leave
+- Insurance questions to settle with your insurer and the provider's office
 
 ## Choosing a Clinic Close to Home
 
-Convenience matters when you are managing ongoing care that may involve several visits. A clinic near your home or workplace makes it far easier to keep appointments, attend follow-ups, and stay consistent with therapy. We serve patients across the Dallas–Fort Worth metroplex, with dedicated resources for [pain management across our metroplex locations](/locations/).
+Convenience matters when you are managing ongoing care that may involve several visits. A clinic near your home or workplace makes it far easier to keep appointments, attend follow-ups, and stay consistent with therapy. Our area pages collect [pain management information for each DFW community](/locations/).
 
 ## The Real Cost of Waiting
 
@@ -76,12 +76,12 @@ Delaying care is rarely free. Untreated pain often spreads, as the body compensa
 
 The encouraging news is that most pain conditions respond extremely well to early, targeted treatment. Seeing a specialist sooner rather than later gives you the widest range of non-surgical options and the best odds of a full, lasting recovery.`,
     faq: [
-      { question: 'How long should I wait before seeing a pain specialist?', answer: 'If your pain has lasted more than six weeks, radiates into an arm or leg, or interferes with sleep and daily activities, it is time to see a specialist. Waiting longer generally narrows your treatment options. Same-day appointments are available at our Dallas clinic.' },
-      { question: 'Do I need a referral to see a pain management doctor in Dallas?', answer: 'It depends on your insurance plan. Some plans require a primary care referral, while many allow you to schedule directly. Our care coordinators verify your benefits and referral requirements before your first appointment so there are no surprises.' },
+      { question: 'How long should I wait before seeing a pain specialist?', answer: 'If your pain has lasted more than six weeks, radiates into an arm or leg, or interferes with sleep and daily activities, it is time to see a specialist. Waiting longer generally narrows your treatment options.' },
+      { question: 'Do I need a referral to see a pain management doctor in Dallas?', answer: 'It depends on your insurance plan. Some plans require a primary care referral, while many allow you to schedule directly. Ask your insurer and the provider\'s office about referral requirements before your first appointment.' },
       { question: 'Will a pain specialist just prescribe opioids?', answer: 'No. Modern pain management prioritizes non-opioid and minimally invasive treatments — injections, nerve blocks, physical therapy, and lifestyle modification. Opioids are used sparingly and only when clearly appropriate. The goal is to treat the source of pain, not simply mask it.' },
       { question: 'What is the difference between a pain specialist and my primary care doctor?', answer: 'Your primary care doctor manages your overall health and treats common, straightforward pain. A pain management specialist has advanced training specifically in diagnosing complex pain and performing image-guided procedures that primary care physicians typically do not offer.' },
       { question: 'Is chronic pain something I just have to live with?', answer: 'In most cases, no. While some conditions cannot be completely cured, the vast majority of chronic pain can be significantly reduced with the right treatment plan. Accepting daily pain as unavoidable often means missing out on effective, available options.' },
-      { question: 'How soon can I get an appointment in Dallas?', answer: 'Our Dallas clinic frequently offers same-day and next-day appointments. When a procedure is indicated, many patients begin treatment during their first or second visit rather than waiting weeks.' },
+      { question: 'How soon can I get an appointment?', answer: 'That depends on the provider. Dallas Pain Help does not book appointments and cannot promise a time. If a procedure is suggested, ask how soon it could be done.' },
     ],
     relatedConditions: ['back-pain', 'sciatica', 'neuropathy'],
     relatedTreatments: ['nerve-block', 'epidural-steroid-injection', 'physical-therapy'],
@@ -89,22 +89,22 @@ The encouraging news is that most pain conditions respond extremely well to earl
   },
   {
     slug: 'non-surgical-back-pain-treatments',
-    title: 'Non-Surgical Back Pain Treatments That Actually Work',
-    metaTitle: 'Non-Surgical Back Pain Treatments in Dallas That Work | Dallas Pain Help',
-    metaDescription: 'Explore proven non-surgical back pain treatments — injections, nerve procedures, and physical therapy — and learn which option fits your diagnosis. Dallas, TX.',
+    title: 'Non-Surgical Back Pain Treatments That Doctors Use',
+    metaTitle: 'Non-Surgical Back Pain Treatments for Dallas | Dallas Pain Help',
+    metaDescription: 'Explore non-surgical back pain treatments — injections, nerve procedures, and physical therapy — and learn which option fits your diagnosis. Dallas, TX.',
     category: 'Treatment Guide',
     date: '2026-06-24',
     readTime: '8 min read',
     author: 'Dallas Pain Help',
-    heroHeading: 'Non-Surgical Back Pain Treatments That Actually Work',
+    heroHeading: 'Non-Surgical Back Pain Treatments That Doctors Use',
     heroSubheading: 'You have more options than surgery or living with the pain. Here is what modern, minimally invasive care looks like.',
-    excerpt: 'Surgery is rarely the first — or best — answer for back pain. These evidence-based, non-surgical treatments help most Dallas patients get relief without the operating room.',
-    intro: 'When back pain becomes constant, it is easy to assume surgery is inevitable. In reality, the overwhelming majority of back pain cases improve without any operation at all. Advances in image-guided injections, nerve procedures, and targeted rehabilitation mean that most patients can find lasting relief through a carefully sequenced, non-surgical plan tailored to the actual source of their pain.',
+    excerpt: 'Surgery is rarely the first — or best — answer for back pain. These evidence-based, non-surgical treatments are often tried before an operation is discussed.',
+    intro: 'When back pain becomes constant, it is easy to assume surgery is inevitable. In many cases it is not. Image-guided injections, nerve procedures, and targeted rehabilitation are usually considered first, matched to the source of the pain.',
     body: `## Why Non-Surgical Care Comes First
 
-Spine surgery carries real risks, a lengthy recovery, and no guarantee of success — which is why responsible pain management always exhausts conservative options first. Studies consistently show that most patients with back pain achieve equal or better long-term outcomes with minimally invasive care compared to early surgery.
+Spine surgery carries real risks, a lengthy recovery, and no guarantee of success — which is why responsible pain management always exhausts conservative options first. 
 
-The key is accurate diagnosis. Effective treatment starts with pinpointing whether your pain comes from a disc, a facet joint, a nerve root, or the surrounding muscles. Our detailed guide to [the causes and treatment of chronic back pain](/conditions/back-pain/) explains how specialists identify the true pain generator before recommending any procedure.
+The key is accurate diagnosis. Effective treatment starts with pinpointing whether your pain comes from a disc, a facet joint, a nerve root, or the surrounding muscles. This detailed guide to [the causes and treatment of chronic back pain](/conditions/back-pain/) explains how specialists identify the true pain generator before recommending any procedure.
 
 ## Epidural Steroid Injections
 
@@ -114,7 +114,7 @@ Most patients feel meaningful relief within three to seven days, and the effect 
 
 ## Radiofrequency Ablation for Facet Pain
 
-Not all back pain comes from discs. Facet joints — the small joints that link the vertebrae — commonly develop arthritis that produces stiffness and deep, aching pain. When diagnostic blocks confirm the facet joints as the source, radiofrequency ablation offers exceptional, long-lasting relief.
+Not all back pain comes from discs. Facet joints — the small joints that link the vertebrae — commonly develop arthritis that produces stiffness and deep, aching pain. When diagnostic blocks confirm the facet joints as the source, radiofrequency ablation may offer longer relief.
 
 The procedure uses precisely controlled heat to interrupt the tiny nerves carrying pain signals from the arthritic joint. A single [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) can deliver twelve to eighteen months of relief, making it one of the most durable non-surgical options available.
 
@@ -122,7 +122,7 @@ The procedure uses precisely controlled heat to interrupt the tiny nerves carryi
 
 No injection is a permanent fix on its own. Long-term relief comes from restoring the strength, flexibility, and movement patterns that protect your spine. That is why physical therapy is the backbone of nearly every successful back pain plan.
 
-After a procedure quiets the pain, a structured [physical therapy program](/treatments/physical-therapy/) uses core stabilization, targeted stretching, and manual techniques to correct the underlying weaknesses that led to injury — dramatically reducing the odds of recurrence.
+After a procedure quiets the pain, a structured [physical therapy program](/treatments/physical-therapy/) uses core stabilization, targeted stretching, and manual techniques to correct the underlying weaknesses that led to injury to lower the odds of recurrence.
 
 <table class="w-full text-sm border-collapse my-6">
 <caption class="text-left font-semibold text-slate-700 mb-2">Non-Surgical Back Pain Options Compared</caption>
@@ -145,30 +145,30 @@ If back pain is limiting your life, a thorough evaluation is the first step. Und
       { question: 'Is radiofrequency ablation painful?', answer: 'The procedure is performed with local anesthetic and mild sedation, so most patients feel little more than pressure. Some soreness at the site is normal for a few days afterward. Because the treated nerves only carry pain signals, there is no loss of strength or sensation.' },
       { question: 'Do I still need physical therapy if injections work?', answer: 'Yes — physical therapy is what makes relief last. Injections calm inflammation, but strengthening the core and correcting movement patterns is what prevents the pain from returning. Skipping rehabilitation is the most common reason pain comes back.' },
       { question: 'How do you know which treatment I need?', answer: 'Diagnosis drives treatment. Through a physical exam, imaging review, and sometimes diagnostic injections, your specialist identifies the exact structure causing your pain and matches it to the most effective option — whether that is a disc-focused injection, a facet procedure, or therapy.' },
-      { question: 'Will my insurance cover non-surgical back pain treatment?', answer: 'Most major insurance plans, including Medicare and commercial plans common in the Dallas area, cover medically necessary injections, nerve procedures, and physical therapy. Our team verifies your specific benefits before treatment begins.' },
+      { question: 'Will my insurance cover non-surgical back pain treatment?', answer: 'It depends on the plan. Many plans cover injections, nerve procedures, and physical therapy they consider medically necessary. Check your specific benefits with your insurer before treatment begins.' },
     ],
     relatedConditions: ['back-pain', 'herniated-disc', 'spinal-stenosis'],
     relatedTreatments: ['epidural-steroid-injection', 'radiofrequency-ablation', 'physical-therapy'],
-    schemaDescription: 'An overview of proven non-surgical back pain treatments in Dallas, including epidural steroid injections, radiofrequency ablation, and physical therapy.',
+    schemaDescription: 'An overview of non-surgical back pain treatments, including epidural steroid injections, radiofrequency ablation, and physical therapy.',
   },
   {
     slug: 'sciatica-causes-symptoms-relief',
     title: 'Sciatica Relief: Causes, Symptoms, and Treatment Options',
     metaTitle: 'Sciatica Relief in Dallas: Causes, Symptoms & Treatment | Dallas Pain Help',
-    metaDescription: 'Sharp, shooting leg pain? Learn what causes sciatica, how to recognize the symptoms, and which non-surgical treatments relieve it fastest. Dallas, TX.',
+    metaDescription: 'Sharp, shooting leg pain? Learn what causes sciatica, how to recognize the symptoms, and which non-surgical treatments may help. Dallas, TX.',
     category: 'Condition Guide',
     date: '2026-07-01',
     readTime: '7 min read',
     author: 'Dallas Pain Help',
     heroHeading: 'Sciatica Relief: Causes, Symptoms, and Treatment Options',
-    heroSubheading: 'That shooting pain down your leg has a name — and a range of effective, non-surgical solutions.',
-    excerpt: 'Sciatica can turn a simple walk into a jolt of shooting pain. Understanding what triggers it is the first step toward the right treatment and lasting relief.',
-    intro: 'Few pains are as distinctive — or as disruptive — as sciatica. A sudden, electric jolt that travels from the lower back through the buttock and down the leg, it can make sitting, standing, and sleeping miserable. While the sensation is dramatic, sciatica is also highly treatable, and understanding its root cause is the key to choosing the treatment that will actually resolve it.',
+    heroSubheading: 'That shooting pain down your leg has a name — and a range of non-surgical treatments.',
+    excerpt: 'Sciatica can turn a simple walk into a jolt of shooting pain. Understanding what triggers it is the first step toward the right treatment.',
+    intro: 'Few pains are as distinctive — or as disruptive — as sciatica. A sudden, electric jolt that travels from the lower back through the buttock and down the leg, it can make sitting, standing, and sleeping miserable. While the sensation is dramatic, understanding its root cause is the key to choosing a treatment.',
     body: `## What Sciatica Really Is
 
 Sciatica is not a diagnosis in itself — it is a symptom. The term describes pain that follows the path of the sciatic nerve, the largest nerve in the body, which runs from the lower spine through each leg. When this nerve or one of its roots becomes compressed or inflamed, pain radiates along its entire length.
 
-Because sciatica is a signal rather than a standalone condition, effective relief depends on identifying what is pressing on the nerve in the first place. Our complete guide to [sciatica and radiating nerve pain](/conditions/sciatica/) breaks down how specialists trace the symptom back to its true source.
+Because sciatica is a signal rather than a standalone condition, effective relief depends on identifying what is pressing on the nerve in the first place. This complete guide to [sciatica and radiating nerve pain](/conditions/sciatica/) breaks down how specialists trace the symptom back to its true source.
 
 ## Common Causes of Sciatic Pain
 
@@ -227,14 +227,14 @@ Simple changes make a real difference: taking standing breaks during long period
     readTime: '8 min read',
     author: 'Dallas Pain Help',
     heroHeading: 'Radiofrequency Ablation vs. Steroid Injections',
-    heroSubheading: 'Two of the most effective non-surgical procedures — and how to know which one fits your diagnosis.',
+    heroSubheading: 'Two common non-surgical procedures, and how they differ.',
     excerpt: 'Steroid injections and radiofrequency ablation both relieve pain without surgery, but they work in completely different ways. Here is how to tell which one you need.',
-    intro: 'If your specialist has mentioned either a steroid injection or radiofrequency ablation, you may be wondering how they differ and which one will help you most. Both are proven, minimally invasive procedures that relieve pain without surgery — but they work through entirely different mechanisms and suit different problems. Understanding the distinction helps you have a more informed conversation about your care.',
+    intro: 'If your specialist has mentioned either a steroid injection or radiofrequency ablation, you may be wondering how they differ and which one will help you most. Both are minimally invasive procedures used to relieve pain without surgery — but they work through entirely different mechanisms and suit different problems. Understanding the distinction helps you have a more informed conversation about your care.',
     body: `## Two Procedures, Two Different Jobs
 
 The most important thing to understand is that these procedures are not competitors — they solve different problems. A steroid injection reduces inflammation, while radiofrequency ablation interrupts pain signals. Which one is right depends entirely on what is causing your pain.
 
-That is why an accurate diagnosis always comes first. Reviewing the full range of [pain conditions treated at our Dallas clinic](/conditions/) shows how the same symptom can arise from very different sources — and why matching the procedure to the cause is essential.
+That is why an accurate diagnosis always comes first. Reviewing the full range of [pain conditions and their causes](/conditions/) shows how the same symptom can arise from very different sources, and why matching the procedure to the cause is essential.
 
 ## How Steroid Injections Work
 
@@ -246,7 +246,7 @@ These injections shine when inflammation is the driver of pain, such as in sciat
 
 Radiofrequency ablation takes a different approach. Instead of reducing inflammation, it uses precisely controlled heat to disable the tiny nerves that carry pain signals from a specific joint — most commonly the arthritic facet joints of the spine.
 
-Because it interrupts the pain pathway itself, [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) provides much longer-lasting relief than an injection — typically twelve to eighteen months — making it ideal for chronic, arthritis-driven pain that keeps returning.
+Because it interrupts the pain pathway itself, [radiofrequency ablation treatment](/treatments/radiofrequency-ablation/) can last longer than an injection, often quoted as twelve to eighteen months, and is mainly considered for chronic, arthritis-driven pain that keeps returning.
 
 ## Which One Is Right for You?
 
@@ -267,14 +267,14 @@ The choice comes down to your diagnosis, how long your pain has lasted, and how 
 
 You do not have to choose between these procedures on your own — that is your specialist's job. After a thorough evaluation, your physician will recommend the option that matches your diagnosis and explain exactly why. For arthritis-related joint pain that keeps coming back, understanding the broader picture of [how joint pain develops and is treated](/conditions/joint-pain/) can help you weigh your options with confidence.
 
-Whichever path is right for you, both procedures share the same goal: meaningful, lasting relief that lets you return to the activities you have been missing — without the risks and recovery of surgery.`,
+Whichever path is right for you, both procedures share the same goal: less pain without open surgery.`,
     faq: [
       { question: 'Can I have both a steroid injection and radiofrequency ablation?', answer: 'Yes, and they are often used together. A diagnostic injection or nerve block frequently comes first to confirm the pain source. If that provides temporary relief, radiofrequency ablation is then used to make the relief last much longer.' },
       { question: 'Which lasts longer, injections or ablation?', answer: 'Radiofrequency ablation lasts significantly longer — typically twelve to eighteen months — because it interrupts the pain signal directly. Steroid injections generally provide weeks to a few months of relief by reducing inflammation.' },
       { question: 'Are these procedures painful?', answer: 'Both are performed with local anesthetic, and radiofrequency ablation usually includes mild sedation. Most patients feel only pressure during the procedure and some temporary soreness afterward. Both are outpatient procedures with quick recovery.' },
       { question: 'How do I know which procedure I need?', answer: 'It depends entirely on your diagnosis. Inflammation-driven pain, such as sciatica, typically responds best to steroid injections, while chronic facet joint arthritis is better suited to radiofrequency ablation. Your specialist determines this through examination and diagnostic testing.' },
       { question: 'Is radiofrequency ablation permanent?', answer: 'The treated nerves do eventually regenerate, usually over twelve to eighteen months, and pain may gradually return. The good news is that the procedure can be safely repeated when needed, restoring long-term relief.' },
-      { question: 'Will insurance cover these procedures?', answer: 'Most major insurance plans, including Medicare, cover medically necessary steroid injections and radiofrequency ablation when conservative care has not provided adequate relief. Our team verifies your benefits before scheduling.' },
+      { question: 'Will insurance cover these procedures?', answer: 'It depends on the plan. Insurers often ask for proof that conservative care has not provided adequate relief before covering steroid injections or radiofrequency ablation. Check your benefits before scheduling.' },
     ],
     relatedConditions: ['arthritis', 'back-pain', 'joint-pain'],
     relatedTreatments: ['radiofrequency-ablation', 'epidural-steroid-injection', 'nerve-block'],
@@ -291,13 +291,13 @@ Whichever path is right for you, both procedures share the same goal: meaningful
     author: 'Dallas Pain Help',
     heroHeading: 'Managing Arthritis Joint Pain Without Surgery',
     heroSubheading: 'Stiff, aching joints do not automatically mean surgery. Modern non-surgical care keeps many patients active for years.',
-    excerpt: 'An arthritis diagnosis can feel like a countdown to joint replacement. In reality, a range of non-surgical treatments relieve pain and preserve function for most patients.',
+    excerpt: 'An arthritis diagnosis can feel like a countdown to joint replacement. In reality, a range of non-surgical treatments may relieve pain and preserve function.',
     intro: 'Arthritis is one of the most common sources of chronic pain, affecting the knees, hips, shoulders, hands, and spine as the protective cartilage in a joint gradually wears away. While there is no way to reverse that wear, there is a great deal that modern pain management can do to relieve the pain, restore function, and delay — often for years — any conversation about surgery.',
     body: `## Understanding Arthritis Pain
 
 Arthritis pain comes from the breakdown of cartilage, the smooth tissue that cushions the ends of bones within a joint. As that cushion thins, bones move with more friction, producing the stiffness, swelling, and aching that define the condition. Over time, the joint may become inflamed and lose range of motion.
 
-The most reassuring fact for patients is that pain severity does not always match the degree of wear seen on an X-ray. This means a well-designed treatment plan can produce major improvements in comfort even when imaging looks advanced. Our overview of [how arthritis affects the joints and spine](/conditions/arthritis/) explains why targeting inflammation and function matters more than the picture alone.
+The most reassuring fact for patients is that pain severity does not always match the degree of wear seen on an X-ray. This means a well-designed treatment plan can produce major improvements in comfort even when imaging looks advanced. This overview of [how arthritis affects the joints and spine](/conditions/arthritis/) explains why targeting inflammation and function matters more than the picture alone.
 
 ## First-Line, Non-Surgical Approaches
 
@@ -309,7 +309,7 @@ Treatment almost always begins with conservative, low-risk strategies that many 
 - Heat and cold therapy for symptom flares
 - Activity modification to protect the joint without becoming sedentary
 
-These measures form the foundation of arthritis care, and for many patients with milder disease they provide substantial, ongoing relief on their own.
+These measures form the foundation of arthritis care, and for many patients with milder disease they provide relief on their own.
 
 ## Joint Injections for Targeted Relief
 

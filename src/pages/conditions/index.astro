@@ -7,8 +7,8 @@ import { conditions } from '../../data/conditions';
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Pain Conditions Treated in Dallas, TX',
-  description: 'Complete list of pain conditions treated by Dallas Pain Help — back pain, sciatica, arthritis, neuropathy, fibromyalgia, and more.',
+  name: 'Pain Conditions Explained',
+  description: 'Guides to common pain conditions: back pain, sciatica, arthritis, neuropathy, fibromyalgia, and more.',
   url: 'https://dallaspainhelp.com/conditions/',
   mainEntity: {
     '@type': 'ItemList',
@@ -23,13 +23,13 @@ const collectionSchema = {
 ---
 
 <BaseLayout
-  title="Pain Conditions Treated in Dallas, TX | Dallas Pain Help"
-  description="Browse all pain conditions treated at our Dallas clinic — back pain, sciatica, arthritis, neuropathy, and more. Expert minimally invasive care. Call today."
+  title="Pain Conditions Explained | Dallas Pain Help"
+  description="Plain guides to back pain, sciatica, arthritis, neuropathy and other pain conditions: symptoms, causes, treatment options, and questions to ask a specialist."
   schema={collectionSchema}
 >
   <!-- Breadcrumbs -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <Breadcrumbs crumbs={[{ label: 'Conditions Treated' }]} />
+    <Breadcrumbs crumbs={[{ label: 'Conditions' }]} />
   </div>
 
   <!-- Hero -->
@@ -37,12 +37,11 @@ const collectionSchema = {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
         <h1 id="cond-index-heading" class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight mb-4">
-          Pain Conditions We Treat in Dallas
+          Pain Conditions Explained for Dallas Readers
         </h1>
         <p class="text-xl text-slate-600 leading-relaxed">
-          Our Dallas pain management team treats all types of chronic and acute pain conditions —
-          from common back pain and sciatica to complex neuropathy and fibromyalgia.
-          Every treatment plan is tailored to your specific diagnosis and goals.
+          Each guide covers symptoms, usual causes, how a diagnosis is made, and the treatments a specialist
+          may discuss. This is general information, not medical advice.
         </p>
       </div>
     </div>
@@ -60,7 +59,7 @@ const collectionSchema = {
             <div class="rounded-xl overflow-hidden" style="aspect-ratio:16/9">
               <img
                 src={`/images/conditions/${condition.slug}-1.webp`}
-                alt={`${condition.name} treatment in Dallas, TX`}
+                alt={`${condition.name} illustration`}
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                 width="1080"
                 height="1080"
@@ -93,7 +92,7 @@ const collectionSchema = {
 
   <CTASection
     heading="Don't See Your Condition?"
-    subheading="Call us — our pain specialists treat a wide range of conditions beyond this list. Same-day appointments available."
+    subheading="Choose Other on the request form and describe it in your own words. We are a matching service, not a medical practice."
     variant="teal"
   />
 </BaseLayout>

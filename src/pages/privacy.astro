@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Privacy: How Dallas Pain Help Shares Your Details"
+  description="What Dallas Pain Help collects on its request form, who may receive it, how the website is measured, and how to ask for your details to be deleted."
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <Breadcrumbs crumbs={[{ label: 'Privacy' }]} />
+  </div>
+
+  <section class="py-14" style="background:linear-gradient(135deg,#0a4a50,#0E5C63)" aria-labelledby="privacy-heading">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 id="privacy-heading" class="text-4xl md:text-5xl font-bold text-white leading-tight mb-4">How We Use and Share Your Details</h1>
+      <p class="text-xl text-teal-100 leading-relaxed">Dallas Pain Help is an information and matching service, not a medical practice. This page says what happens to the details you send us.</p>
+    </div>
+  </section>
+
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 prose-medical">
+    <h2>What You Send Us</h2>
+    <p>
+      The request form collects your name, phone number, email address if you give one, the type of pain, the best
+      time to contact you, and anything you type in the message. It is sent to us by email.
+    </p>
+    <h2>Who May Receive It</h2>
+    <p>
+      We may share those details with an independent pain provider in the Dallas area so that the provider can contact
+      you. The provider may pay us for the introduction. Once a provider has your details, that provider's own privacy
+      practices apply.
+    </p>
+    <h2>What This Is Not</h2>
+    <p>
+      We are not a health care provider, so the form is not a medical record. Please do not send insurance numbers,
+      Social Security numbers or medical files.
+    </p>
+    <h2>How the Website Is Measured</h2>
+    <p>
+      The site uses Google Analytics and Microsoft Clarity. They use cookies and record how pages are used, such as
+      which pages are opened, clicks and scrolling. You can block cookies in your browser settings.
+    </p>
+    <h2>Asking Us to Delete Your Details</h2>
+    <p>
+      Use <a href="/contact/">the form on our contact page</a>, choose Other, and say in the message that you want your
+      details deleted. If a provider already has them, you will need to ask that provider as well.
+    </p>
+  </div>
+</BaseLayout>

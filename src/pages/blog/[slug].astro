@@ -194,8 +194,8 @@ function renderBody(text: string): string {
         <!-- Quick appointment form -->
         <div class="card p-6 sticky top-24">
           <AppointmentForm
-            heading="Request Appointment"
-            subheading="Same-day availability. Confirm within 1 hour."
+            heading="Ask to Be Contacted"
+            subheading="Free to use. This does not book an appointment."
             compact={true}
           />
         </div>
@@ -224,9 +224,9 @@ function renderBody(text: string): string {
 
         <!-- Trust block -->
         <div style="background:linear-gradient(135deg,#0E5C63,#1A8A99)" class="rounded-2xl p-5 text-white">
-          <h3 class="font-bold mb-3 text-sm">Why Choose Dallas Pain Help?</h3>
+          <h3 class="font-bold mb-3 text-sm">What Dallas Pain Help Is</h3>
           <ul class="space-y-2.5">
-            {['Board-certified pain specialists', 'Same-day appointments available', 'Most insurance accepted', 'Minimally invasive approach', 'Bilingual care (EN/ES)'].map(item => (
+            {['A free information and matching service', 'Not a medical practice', 'Requests may go to an independent provider', 'We may be paid by providers', 'No promise of a match or a time'].map(item => (
               <li class="flex items-center gap-2 text-sm text-teal-100">
                 <svg class="w-4 h-4 text-coral-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
@@ -235,13 +235,10 @@ function renderBody(text: string): string {
               </li>
             ))}
           </ul>
-          <a href="tel:+12145550100" class="btn-white mt-4 w-full justify-center text-sm py-3">
-            Call (214) 555-0100
-          </a>
         </div>
       </aside>
     </div>
   </div>
 
-  <CTASection heading="Ready to Talk to a Dallas Pain Specialist?" />
+  <CTASection heading="Would You Like a Pain Provider to Contact You?" />
 </BaseLayout>

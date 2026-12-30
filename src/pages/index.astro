@@ -6,46 +6,14 @@ import { conditions } from '../data/conditions';
 import { treatments } from '../data/treatments';
 import { locations } from '../data/locations';
 
-const phone = '(214) 555-0100';
-const phoneHref = 'tel:+12145550100';
-// TODO: Replace with real clinic phone number before launch
 
-const localBusinessSchema = {
+const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': ['MedicalBusiness', 'LocalBusiness'],
+  '@type': 'Organization',
   name: 'Dallas Pain Help',
-  description: 'Board-certified pain management specialists serving Dallas–Fort Worth. Minimally invasive treatments for chronic and acute pain.',
+  description: 'A free information and matching service for people with pain in the Dallas–Fort Worth area. Not a medical practice.',
   url: 'https://dallaspainhelp.com/',
-  logo: {
-    '@type': 'ImageObject',
-    url: 'https://dallaspainhelp.com/apple-touch-icon.png',
-    width: 180,
-    height: 180,
-  },
-  image: 'https://dallaspainhelp.com/apple-touch-icon.png',
-  telephone: '+12145550100', // TODO: Replace with real number
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: '1234 Medical Drive, Suite 100', // TODO: Replace with real address
-    addressLocality: 'Dallas',
-    addressRegion: 'TX',
-    postalCode: '75201', // TODO: Replace with real ZIP
-    addressCountry: 'US',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 32.7767, // TODO: Replace with real coordinates
-    longitude: -96.7970,
-  },
-  openingHoursSpecification: [
-    { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday'], opens: '08:00', closes: '18:00' },
-    { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '09:00', closes: '13:00' },
-  ],
-  areaServed: ['Dallas', 'Plano', 'Irving', 'Arlington', 'Frisco', 'Garland', 'Mesquite', 'Richardson', 'Carrollton', 'McKinney', 'Grand Prairie', 'Denton', 'Lewisville'],
-  priceRange: '$$', // TODO: Verify before launch
-  medicalSpecialty: 'Pain Management',
-  // TODO: Add real review/rating data below — do NOT fabricate these values
-  // aggregateRating: { '@type': 'AggregateRating', ratingValue: '4.9', reviewCount: '150' }
+  logo: 'https://dallaspainhelp.com/apple-touch-icon.png',
 };
 
 const websiteSchema = {
@@ -53,68 +21,26 @@ const websiteSchema = {
   '@type': 'WebSite',
   name: 'Dallas Pain Help',
   url: 'https://dallaspainhelp.com/',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: 'https://dallaspainhelp.com/?s={search_term_string}',
-    'query-input': 'required name=search_term_string',
-  },
 };
+
+const faqs = [
+  { q: "Is Dallas Pain Help a clinic?", a: "No. It is a free information and matching service. We have no doctors, no treatment rooms and no office you can visit. Any care you receive comes from an independent provider." },
+  { q: "What happens after I send a request?", a: "We read it and try to pass it to an independent pain provider in the Dallas area, who may then contact you. We cannot promise a match, a particular provider, or how soon you will hear." },
+  { q: "Does it cost me anything?", a: "Sending a request is free. We may be paid by a provider for the introduction. The provider sets its own fees, so ask about cost before you agree to a visit." },
+  { q: "Will my insurance cover pain treatment?", a: "That depends on your plan and on the provider. Ask the provider's office which plans it takes, and ask your insurer about referrals and prior authorization." },
+  { q: "Do I need a referral to see a pain management doctor in Dallas?", a: "It depends on your insurance plan and the provider. Some plans require a referral from a primary care doctor. Your insurer can tell you." },
+  { q: "What should I bring to a first pain management appointment?", a: "Usually a photo ID, your insurance card, a list of current medications, reports or discs from any MRI, CT or X-ray, and records of earlier treatment. The provider's office will confirm what it needs." },
+  { q: "What does a pain management specialist do?", a: "A pain specialist is a physician who focuses on diagnosing and treating pain. Primary care doctors handle general health and may refer patients whose pain has not improved. You can check any Texas physician's license on the Texas Medical Board website." },
+  { q: "Will I need surgery for my pain?", a: "Not necessarily. Physicians usually consider medication, physical therapy and minimally invasive procedures first. Only a physician who has examined you can advise on surgery." },
+  { q: "How quickly do pain procedures work?", a: "It depends on the procedure and the person. A local anesthetic can act within minutes, a steroid injection takes days, and radiofrequency ablation can take a few weeks. Ask the physician what is realistic for you." },
+  { q: "Can I keep taking my current medications?", a: "Do not stop any medicine because of something you read here. Tell the provider everything you take, including blood thinners, and follow the instructions of the doctor who prescribed it." },
+  { q: "Can I use this service in an emergency?", a: "No. Call 911 or go to an emergency room. The table on this page lists symptoms that should not wait for a reply to a web form." },
+];
 
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'What types of pain do you treat in Dallas?',
-      acceptedAnswer: { '@type': 'Answer', text: 'We treat all types of chronic and acute pain including back pain, neck pain, sciatica, arthritis, knee pain, shoulder pain, migraines, neuropathy, fibromyalgia, and more. Our board-certified pain management physicians offer a full range of minimally invasive treatments.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do you accept insurance for pain management in Dallas?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Yes — we accept most major insurance plans including Blue Cross Blue Shield of Texas, UnitedHealthcare, Aetna, Cigna, Medicare, and Medicaid. Our team verifies your benefits before your first appointment so there are no surprises.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Are same-day pain management appointments available in Dallas?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Same-day and next-day appointments are frequently available at our Dallas clinic. Call our office or use the online appointment request form and we will confirm within 1 business hour.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do I need a referral to see a pain management doctor in Dallas?',
-      acceptedAnswer: { '@type': 'Answer', text: 'In most cases, no referral is required. Many insurance plans allow direct access to pain management specialists. We recommend checking with your insurance plan, and our team can help verify your specific coverage.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Will I need surgery for my pain?',
-      acceptedAnswer: { '@type': 'Answer', text: 'The vast majority of chronic pain conditions can be effectively managed without surgery using minimally invasive procedures such as epidural steroid injections, nerve blocks, radiofrequency ablation, and spinal cord stimulation. Surgery is considered only when conservative and interventional options have been exhausted.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'What should I bring to my first pain management appointment?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Please bring your photo ID, insurance card, a list of current medications, any relevant imaging (MRI, CT, X-ray) on disc or reports, and any prior medical records related to your pain condition. Arriving 15 minutes early for new patient paperwork is appreciated.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the difference between a pain management specialist and a primary care doctor?',
-      acceptedAnswer: { '@type': 'Answer', text: 'A pain management specialist completes fellowship training beyond residency specifically in diagnosing and treating pain conditions with advanced interventional procedures. Primary care physicians are generalists who refer to pain specialists for complex or treatment-resistant pain that requires specialized expertise.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'How quickly will I feel relief after a pain management procedure?',
-      acceptedAnswer: { '@type': 'Answer', text: 'It depends on the procedure. Nerve blocks with local anesthetic provide relief within minutes. Epidural steroid injections typically begin working in 3–5 days. Radiofrequency ablation takes 2–4 weeks. PRP therapy shows gradual improvement over 4–12 weeks. Your physician will set specific expectations at your consultation.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Is pain management only for older patients?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Pain management treats patients of all ages — from younger adults with sports injuries and disc herniations to older patients with spinal stenosis and osteoarthritis. We customize every treatment plan to the patient\'s age, lifestyle, and goals.' },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can I continue to take my current medications while receiving pain management care?',
-      acceptedAnswer: { '@type': 'Answer', text: 'In most cases, yes. Your pain management physician will review your medication list at your first visit and give specific instructions for each procedure — some blood thinners may need to be paused before injections, coordinated with your primary care doctor.' },
-    },
-  ],
+  mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
 
 const conditionIcons: Record<string, string> = {
@@ -129,41 +55,12 @@ const treatmentIcons: Record<string, string> = {
   'spinal-cord-stimulation': 'M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v10m0 0H5a2 2 0 01-2-2V9m6 4h10a2 2 0 002-2V9m-6 4v8m0 0H9m6 0h4',
 };
 
-const stats = [
-  { value: '15+', label: 'Years of Experience', note: '// TODO: Replace with verified figure' },
-  { value: '5,000+', label: 'Patients Treated', note: '// TODO: Replace with verified figure' },
-  { value: '95%', label: 'Patient Satisfaction', note: '// TODO: Replace with real survey data' },
-  { value: '13', label: 'DFW Areas Served', note: '' },
-];
-
-const testimonials = [
-  // TODO: Replace with real, verifiable patient testimonials. Obtain written consent.
-  // Do NOT publish fabricated reviews — this violates FTC guidelines and can harm patients.
-  {
-    name: 'Patient Name Here',
-    location: 'Dallas, TX',
-    text: 'TODO: Replace this with a real patient testimonial. Obtain written consent and HIPAA authorization before publishing.',
-    rating: 5,
-  },
-  {
-    name: 'Patient Name Here',
-    location: 'Plano, TX',
-    text: 'TODO: Replace this with a real patient testimonial. Obtain written consent and HIPAA authorization before publishing.',
-    rating: 5,
-  },
-  {
-    name: 'Patient Name Here',
-    location: 'Frisco, TX',
-    text: 'TODO: Replace this with a real patient testimonial. Obtain written consent and HIPAA authorization before publishing.',
-    rating: 5,
-  },
-];
 ---
 
 <BaseLayout
-  title="Pain Management in Dallas, TX | Dallas Pain Help"
-  description="Expert pain management in Dallas, TX. Board-certified specialists for back pain, sciatica, arthritis & more. Same-day appointments. Call (214) 555-0100."
-  schema={[localBusinessSchema, websiteSchema, faqSchema]}
+  title="Pain Management in Dallas, TX: Information and Matching"
+  description="Free information about pain conditions and treatments, and one simple request to be contacted by an independent pain provider in the Dallas area."
+  schema={[organizationSchema, websiteSchema, faqSchema]}
 >
 
   <!-- ══════════════════════════════════════════════════════════
@@ -193,22 +90,22 @@ const testimonials = [
           <!-- Trust badge -->
           <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-1.5 mb-6">
             <span class="w-2 h-2 rounded-full bg-coral-400 shrink-0"></span>
-            <span class="text-sm text-teal-50 font-medium">Board-Certified Pain Specialists · Dallas, TX</span>
+            <span class="text-sm text-teal-50 font-medium">Free information and matching service · Dallas, TX</span>
           </div>
 
           <h1 id="hero-heading" class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-[1.1] mb-5">
-            Expert Pain Relief<br />
-            <span style="color:#F4A259">in Dallas, TX</span>
+            Pain Management<br />
+            <span class="text-coral-400">in Dallas, TX</span>
           </h1>
 
           <p class="text-xl text-teal-100 leading-relaxed mb-8 max-w-lg">
-            Minimally invasive treatments for back pain, sciatica, arthritis, and all chronic pain conditions.
-            Most insurance accepted. Same-day appointments available.
+            Read plain guides to back pain, sciatica, arthritis and other pain conditions, then ask to be contacted
+            by an independent pain provider in the Dallas area. We are not a medical practice.
           </p>
 
           <!-- Trust badges row -->
           <div class="flex flex-wrap gap-3 mb-8">
-            {['Same-Day Appointments', 'Most Insurance Accepted', 'Board-Certified Specialists'].map(b => (
+            {['Free to use', 'Independent providers', 'Not for emergencies'].map(b => (
               <span class="flex items-center gap-1.5 text-sm text-teal-50 bg-white/10 rounded-full px-3 py-1.5">
                 <svg class="w-3.5 h-3.5 text-coral-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
@@ -224,17 +121,7 @@ const testimonials = [
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
               </svg>
-              Request Appointment
-            </a>
-            <a
-              href={phoneHref}
-              class="btn-white text-base py-4 px-8 justify-center"
-              aria-label={`Call ${phone}`}
-            >
-              <svg class="w-5 h-5 text-teal-700" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
-              </svg>
-              {phone}
+              Request Contact
             </a>
           </div>
         </div>
@@ -244,7 +131,7 @@ const testimonials = [
           <div class="relative rounded-2xl overflow-hidden shadow-2xl shadow-teal-900/40" style="aspect-ratio:4/3">
             <img
               src="/images/treatments/physical-therapy-1.webp"
-              alt="Pain specialist treating a patient at Dallas Pain Help clinic in Dallas, TX"
+              alt="Illustration of a physical therapy session"
               class="absolute inset-0 w-full h-full object-cover"
               width="1080"
               height="1080"
@@ -262,8 +149,8 @@ const testimonials = [
                 </svg>
               </div>
               <div>
-                <p class="text-sm font-semibold text-slate-900">Same-day available</p>
-                <p class="text-xs text-slate-500">Call or request online</p>
+                <p class="text-sm font-semibold text-slate-900">One free request</p>
+                <p class="text-xs text-slate-500">No appointment is booked</p>
               </div>
             </div>
           </div>
@@ -278,10 +165,9 @@ const testimonials = [
   <section class="py-20 bg-white" aria-labelledby="conditions-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 id="conditions-heading" class="section-heading">Conditions We Treat in Dallas</h2>
+        <h2 id="conditions-heading" class="section-heading">Pain Conditions Explained</h2>
         <p class="section-subheading max-w-2xl mx-auto">
-          From back pain and sciatica to arthritis and neuropathy — we diagnose the root cause
-          and deliver targeted, minimally invasive treatment.
+          Symptoms, usual causes, and the treatments a pain specialist may discuss.
         </p>
       </div>
 
@@ -315,7 +201,7 @@ const testimonials = [
   <!-- Which symptoms should not wait, and what to have ready -->
   <section class="py-20 bg-white" aria-labelledby="before-heading">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 id="before-heading" class="section-heading">Before You Request a Pain Management Appointment</h2>
+      <h2 id="before-heading" class="section-heading">Before You Send a Pain Management Request</h2>
       <p class="mt-4 text-slate-600 leading-relaxed">
         An online request is not the right route for every kind of pain. The table uses guidance from MedlinePlus, the
         National Library of Medicine's patient site, on <a href="https://medlineplus.gov/ency/article/007425.htm" class="text-teal-700 underline">low back pain</a>,
@@ -359,10 +245,9 @@ const testimonials = [
   <section class="py-20" style="background:#f5f7f8" aria-labelledby="treatments-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 id="treatments-heading" class="section-heading">Our Pain Management Treatments</h2>
+        <h2 id="treatments-heading" class="section-heading">Pain Management Treatments Explained</h2>
         <p class="section-subheading max-w-2xl mx-auto">
-          Advanced, evidence-based procedures performed by fellowship-trained pain management physicians
-          at our Dallas clinic.
+          What each procedure involves and what to ask before you agree to one.
         </p>
       </div>
 
@@ -400,43 +285,41 @@ const testimonials = [
   </section>
 
   <!-- ══════════════════════════════════════════════════════════
-       WHY CHOOSE US
+       WHAT THIS SERVICE IS
   ══════════════════════════════════════════════════════════ -->
   <section class="py-20 bg-white" aria-labelledby="why-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-16 items-center">
         <div>
           <h2 id="why-heading" class="section-heading mb-4">
-            Why Dallas Patients Choose Us for Pain Management
+            What Dallas Pain Help Is, and What It Is Not
           </h2>
           <p class="text-slate-600 leading-relaxed mb-8">
-            At Dallas Pain Help, we combine board-certified expertise, the latest minimally invasive
-            procedures, and genuine compassion to deliver outcomes that change lives. Pain should not
-            be accepted as inevitable — and it doesn't have to be.
+            This website gives general information and takes requests from people who want to hear from a pain
+            provider. We do not examine, diagnose or treat anyone.
           </p>
 
           <div class="space-y-5">
             {[
               {
                 icon: 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z',
-                title: 'Board-Certified Specialists',
-                // TODO: Verify board certifications before launch
-                desc: 'Our physicians hold board certification in Pain Medicine and fellowship training in interventional pain management — meaning you see a physician with advanced, subspecialty expertise in diagnosing and treating pain.',
+                title: 'Independent providers',
+                desc: 'A provider who contacts you runs their own practice and is responsible for their own care. Check the license on the Texas Medical Board website before a visit.',
               },
               {
                 icon: 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z',
-                title: 'Same-Day Appointments',
-                desc: 'Pain doesn\'t wait — neither should you. We routinely offer same-day and next-day appointments for both new and established patients.',
+                title: 'No promised timing',
+                desc: 'We do not book appointments. A request may not lead to a match, and we cannot say how soon a provider will reply.',
               },
               {
                 icon: 'M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z',
-                title: 'Most Insurance Accepted',
-                desc: 'We accept Blue Cross Blue Shield of Texas, Aetna, Cigna, UnitedHealthcare, Medicare, Medicaid, and most major plans. We verify your benefits before your visit.',
+                title: 'Insurance is between you and the provider',
+                desc: 'Ask the provider\'s office which plans it takes, and ask your insurer what is covered.',
               },
               {
                 icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z',
-                title: 'Bilingual Care (English & Spanish)',
-                desc: 'Our bilingual team serves Dallas\'s diverse community with full Spanish-language consultations, ensuring every patient receives accurate, culturally sensitive care.',
+                title: 'How we are paid',
+                desc: 'The service is free for you. We may be paid by a provider for an introduction.',
               },
             ].map(item => (
               <div class="flex gap-4">
@@ -457,19 +340,12 @@ const testimonials = [
           </div>
         </div>
 
-        <!-- Stats -->
+        <!-- Image -->
         <div class="grid grid-cols-2 gap-5">
-          {stats.map(stat => (
-            <div class="card p-6 text-center">
-              <div class="text-4xl font-bold mb-1" style="color:#0E5C63">{stat.value}</div>
-              <div class="text-sm font-medium text-slate-700">{stat.label}</div>
-              {/* TODO: Replace stat values with verified figures before launch */}
-            </div>
-          ))}
           <div class="col-span-2 rounded-2xl overflow-hidden" style="min-height:180px">
             <img
               src="/images/treatments/physical-therapy-2.webp"
-              alt="Physical therapy and rehabilitation session at a Dallas pain management clinic"
+              alt="Illustration of a rehabilitation exercise session"
               class="w-full h-full object-cover"
               width="1080"
               height="1080"
@@ -488,9 +364,9 @@ const testimonials = [
   <section class="py-20" style="background:#f5f7f8" aria-labelledby="locations-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 id="locations-heading" class="section-heading">Pain Management Across the DFW Metroplex</h2>
+        <h2 id="locations-heading" class="section-heading">Pain Management Information by DFW City</h2>
         <p class="section-subheading max-w-2xl mx-auto">
-          Serving Dallas and all major surrounding communities — expert pain care close to where you live.
+          Local pages for Dallas and twelve nearby cities. We have no offices in these cities.
         </p>
       </div>
 
@@ -511,23 +387,20 @@ const testimonials = [
       </div>
 
       <div class="text-center mt-8">
-        <a href="/locations/" class="btn-secondary">View All Service Areas</a>
+        <a href="/locations/" class="btn-secondary">View All DFW Areas</a>
       </div>
     </div>
   </section>
 
   <!-- ══════════════════════════════════════════════════════════
-       TRUST SIGNALS
-       TODO: Replace this section with real patient testimonials once
-       written consent + HIPAA authorization is obtained. Do NOT
-       publish fabricated reviews — FTC guidelines prohibit this.
+       CHOOSING A PROVIDER
   ══════════════════════════════════════════════════════════ -->
   <section class="py-20 bg-white" aria-labelledby="trust-heading">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <h2 id="trust-heading" class="section-heading">Why Dallas Trusts Us for Pain Care</h2>
+        <h2 id="trust-heading" class="section-heading">How to Check a Pain Provider</h2>
         <p class="section-subheading max-w-xl mx-auto">
-          A pain management practice built on accurate diagnosis, the least invasive effective treatment, and honest communication with every patient.
+          Three things worth doing before you agree to a visit, whoever contacts you.
         </p>
       </div>
 
@@ -535,18 +408,18 @@ const testimonials = [
         {[
           {
             icon: 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z',
-            title: 'Accurate Diagnosis First',
-            body: 'We invest the time to find the precise source of your pain before recommending any treatment. The right diagnosis is the foundation of everything that follows.',
+            title: 'Look up the license',
+            body: 'Search the physician\'s name on the Texas Medical Board website. It shows license status and any public board actions.',
           },
           {
             icon: 'M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z',
-            title: 'Fast Access to Care',
-            body: 'Same-day and next-day appointments are routinely available. We know that every day spent waiting is a day lost from your work, family, and life in Dallas.',
+            title: 'Ask who will treat you',
+            body: 'Find out who performs the procedure, how often they do it, and whether image guidance is used.',
           },
           {
             icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z',
-            title: 'Care Without Barriers',
-            body: 'We accept most major insurance plans and offer bilingual English/Spanish consultations. Our goal is to make expert pain management accessible to every Dallas patient.',
+            title: 'Get the cost first',
+            body: 'Ask for the fee, whether the practice is in network with your plan, and whether prior authorization is needed.',
           },
         ].map(item => (
           <div class="card p-7 flex flex-col gap-4">
@@ -570,14 +443,14 @@ const testimonials = [
   ══════════════════════════════════════════════════════════ -->
   <section class="py-20" style="background:linear-gradient(135deg,#0E5C63,#1A8A99)" aria-labelledby="how-heading">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 id="how-heading" class="text-3xl md:text-4xl font-bold text-white mb-3">Your Path to Pain Relief</h2>
-      <p class="text-teal-100 text-lg mb-12">Three simple steps to living without pain in Dallas.</p>
+      <h2 id="how-heading" class="text-3xl md:text-4xl font-bold text-white mb-3">How Matching Works</h2>
+      <p class="text-teal-100 text-lg mb-12">What happens to your request, step by step.</p>
 
       <div class="grid md:grid-cols-3 gap-8">
         {[
-          { step: '01', title: 'Call or Request Online', desc: 'Call (214) 555-0100 or submit our online form. Same-day appointments are often available. We\'ll confirm within 1 business hour.' },
-          { step: '02', title: 'Expert Consultation', desc: 'A board-certified pain management physician evaluates your pain, reviews imaging, and creates a personalized treatment plan designed for your goals.' },
-          { step: '03', title: 'Get Relief & Live Fully', desc: 'Begin your treatment — often in the same visit. Return to the activities you love in Dallas without pain limiting you.' },
+          { step: '01', title: 'You send a request', desc: 'Give your name, a phone number, and the type of pain. Keep other health details short.' },
+          { step: '02', title: 'We try to pass it on', desc: 'We share it with an independent pain provider in the Dallas area. We cannot promise a match.' },
+          { step: '03', title: 'The provider may contact you', desc: 'You decide whether to book. Fees, insurance and care are between you and the provider.' },
         ].map(item => (
           <div class="flex flex-col items-center">
             <div class="w-16 h-16 rounded-2xl flex items-center justify-center mb-5 text-2xl font-bold text-teal-800" style="background:rgba(255,255,255,0.15); backdrop-filter:blur(4px); color:white; border:1px solid rgba(255,255,255,0.2)">
@@ -598,52 +471,11 @@ const testimonials = [
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
         <h2 id="faq-heading" class="section-heading">Frequently Asked Questions</h2>
-        <p class="section-subheading">Everything you need to know about pain management care in Dallas.</p>
+        <p class="section-subheading">How this service works, and common questions about pain care.</p>
       </div>
 
       <div class="space-y-4">
-        {[
-          {
-            q: 'What types of pain do you treat in Dallas?',
-            a: 'We treat all types of chronic and acute pain including back pain, neck pain, sciatica, arthritis, knee pain, shoulder pain, migraines, neuropathy, fibromyalgia, and more. Our board-certified pain management physicians offer a full range of minimally invasive treatments.',
-          },
-          {
-            q: 'Do you accept insurance for pain management in Dallas?',
-            a: 'Yes — we accept most major insurance plans including Blue Cross Blue Shield of Texas, UnitedHealthcare, Aetna, Cigna, Medicare, and Medicaid. Our team verifies your benefits before your first appointment so there are no surprises.',
-          },
-          {
-            q: 'Are same-day pain management appointments available?',
-            a: 'Same-day and next-day appointments are frequently available at our Dallas clinic. Call our office or use the online appointment request form and we will confirm within 1 business hour.',
-          },
-          {
-            q: 'Do I need a referral to see a pain management doctor in Dallas?',
-            a: 'In most cases, no referral is required. Many insurance plans allow direct access to pain management specialists. We recommend checking with your insurance plan, and our team can help verify your specific coverage.',
-          },
-          {
-            q: 'Will I need surgery for my pain?',
-            a: 'The vast majority of chronic pain conditions can be effectively managed without surgery using minimally invasive procedures such as epidural steroid injections, nerve blocks, radiofrequency ablation, and spinal cord stimulation. Surgery is considered only when conservative and interventional options have been exhausted.',
-          },
-          {
-            q: 'What should I bring to my first pain management appointment?',
-            a: 'Please bring your photo ID, insurance card, a list of current medications, any relevant imaging (MRI, CT, X-ray) on disc or reports, and any prior medical records related to your pain condition. Arriving 15 minutes early for new patient paperwork is appreciated.',
-          },
-          {
-            q: 'What is the difference between a pain management specialist and a primary care doctor?',
-            a: 'A pain management specialist completes fellowship training beyond residency specifically in diagnosing and treating pain conditions with advanced interventional procedures — epidural injections, nerve blocks, radiofrequency ablation, and spinal cord stimulation. Primary care physicians are generalists who refer to pain specialists for complex or treatment-resistant pain that requires specialized expertise.',
-          },
-          {
-            q: 'How quickly will I feel relief after a pain management procedure?',
-            a: 'It depends on the procedure. Nerve blocks with local anesthetic provide relief within minutes. Epidural steroid injections typically begin working in 3–5 days with full effect at 2 weeks. Radiofrequency ablation takes 2–4 weeks as the ablated nerve fully loses function. PRP therapy shows gradual improvement over 4–12 weeks. Your physician will set specific expectations at your consultation.',
-          },
-          {
-            q: 'Is pain management only for older patients?',
-            a: 'Pain management treats patients of all ages. Younger adults commonly present with sports injuries, herniated discs from active lifestyles, and occupational injuries. Middle-aged patients frequently have degenerative disc disease and joint arthritis. Older adults present with spinal stenosis, severe osteoarthritis, and neuropathy. We customize every treatment plan to the patient\'s age, lifestyle, and goals.',
-          },
-          {
-            q: 'Can I continue to take my current medications while receiving pain management care?',
-            a: 'In most cases, yes. Your pain management physician will review your medication list at your first visit. Some blood thinners may need to be paused before procedures. NSAIDs should be stopped before PRP injections. Your physician will give you specific instructions for each procedure, always coordinated with your primary care doctor to avoid any interactions.',
-          },
-        ].map((item, i) => (
+        {faqs.map((item, i) => (
           <details class="card group" id={`faq-${i}`}>
             <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer list-none font-semibold text-slate-800 hover:text-teal-700 transition-colors select-none">
               {item.q}
@@ -666,15 +498,15 @@ const testimonials = [
   <section class="py-20 bg-teal-50" aria-labelledby="appt-form-heading">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <AppointmentForm
-        heading="Request Your Appointment Today"
-        subheading="Fill out the form below and we'll confirm your appointment within 1 business hour. Same-day appointments are often available."
+        heading="Ask to Be Contacted"
+        subheading="Free to use. We try to pass your request to an independent pain provider in the Dallas area."
       />
     </div>
   </section>
 
   <CTASection
-    heading="Ready to Live Without Pain in Dallas?"
-    subheading="Call us now or request an appointment online. Same-day availability. Most insurance accepted."
+    heading="Would You Like a Pain Provider to Contact You?"
+    subheading="Send one free request. We are a matching service, not a medical practice, and we may be paid by providers."
     variant="dark"
   />
 </BaseLayout>

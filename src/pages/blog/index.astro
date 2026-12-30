@@ -10,7 +10,7 @@ const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'Blog',
   name: 'Dallas Pain Help Blog',
-  description: 'Expert guides on pain management, non-surgical treatments, and living pain-free in Dallas, TX.',
+  description: 'Guides on pain management and non-surgical treatments for Dallas readers.',
   url: 'https://dallaspainhelp.com/blog/',
   blogPost: sortedPosts.map(p => ({
     '@type': 'BlogPosting',
@@ -27,8 +27,8 @@ function dateLabel(d: string) {
 ---
 
 <BaseLayout
-  title="Pain Management Blog | Expert Guides for Dallas Patients | Dallas Pain Help"
-  description="Expert guides on pain management, non-surgical back pain treatments, sciatica relief and arthritis care from Dallas Pain Help."
+  title="Pain Management Blog for Dallas Readers | Dallas Pain Help"
+  description="Plain guides on pain management, non-surgical back pain treatments, sciatica relief and arthritis care from Dallas Pain Help."
   schema={collectionSchema}
 >
   <!-- Breadcrumbs -->
@@ -44,7 +44,7 @@ function dateLabel(d: string) {
           Pain Management Insights &amp; Guides
         </h1>
         <p class="text-xl text-slate-600 leading-relaxed">
-          Practical, doctor-informed guidance on treating chronic pain without surgery —
+          Practical general information about treating chronic pain without surgery —
           from understanding your options to knowing when it is time to see a specialist.
         </p>
       </div>
@@ -82,5 +82,5 @@ function dateLabel(d: string) {
     </div>
   </section>
 
-  <CTASection heading="Have Questions About Your Pain?" />
+  <CTASection heading="Would You Like a Pain Provider to Contact You?" />
 </BaseLayout>
